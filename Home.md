@@ -26,13 +26,17 @@ Apoiam esta iniciativa instituições que:
     <td width="33%" align="center" valign="middle">
       <img src="https://github.com/user-attachments/assets/d6beb057-eefb-49ac-af17-d72cb7fdb86d" style="max-width: 100%; height: auto;"><br>
       <strong><a href="https://www.qway.com.br">QWay</a></strong><br>
-      <sub>Comunidade global de QA e Testes de Software. Oferece conteúdo, cursos, mentorias, eventos e conteúdos técnicos para estudantes e profissionais da área.</sub>
+      <sub>Comunidade global de QA e Testes de Software. Oferece cursos, mentorias, eventos e conteúdos técnicos para profissionais da área.</sub>
     </td>
     <td width="33%" align="center" valign="middle">
-      <!-- Futuro apoiador 2 -->
+      <strong>📣 Sua instituição aqui!</strong><br>
+      <sub>Apoie a iniciativa QA₂TS e tenha sua marca reconhecida como parceira da qualificação aberta em QA.</sub><br>
+      <a href="https://github.com/qway-tech/qa2ts-brasil/wiki/07-%E2%80%90-Apoio-Institucional">💬 Saiba como apoiar</a>
     </td>
     <td width="33%" align="center" valign="middle">
-      <!-- Futuro apoiador 3 -->
+      <strong>📣 Seja um apoiador!</strong><br>
+      <sub>Mostre seu compromisso com a educação técnica e ética no mercado de QA. Apoio gratuito e com destaque institucional.</sub><br>
+      <a href="https://github.com/qway-tech/qa2ts-brasil/issues/new?template=apoio-institucional.yml&title=%F0%9F%8F%A2%20[Apoio]%20Nome%20da%20Institui%C3%A7%C3%A3o">💬 Apoie agora</a>
     </td>
   </tr>
 </table>
