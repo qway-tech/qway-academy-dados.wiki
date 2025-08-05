@@ -1,4 +1,4 @@
-# 🧭 Navegue pela Wiki
+## 🧭 Navegue pela Wiki
 
 | Página | Descrição |
 |--------|-----------|
