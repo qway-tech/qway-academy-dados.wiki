@@ -1,5 +1,3 @@
-# 🇧🇷 QA₂TS-Brasil – Qualificação Aberta em QA e Teste de Software
-
 Bem-vindo(a) à **Wiki oficial** do projeto **QA₂TS-Brasil**!  
 Aqui você encontra todas as informações sobre a estrutura, governança, contribuição e evolução do nosso projeto de qualificação aberta e gratuita em **Qualidade de Software (QA)**.
 
