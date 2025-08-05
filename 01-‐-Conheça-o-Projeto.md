@@ -14,7 +14,7 @@ Aqui você encontra todas as informações sobre a estrutura, governança, contr
 - Focada na **realidade brasileira**
 - Com um processo transparente, auditável e 100% comunitário
 
-Nosso objetivo é criar uma trilha completa de aprendizagem, com:
+Nosso objetivo é criar uma experiência completa de aprendizagem, com:
 
 - 📚 Módulos técnicos
 - ✅ Quizzes e simulados
