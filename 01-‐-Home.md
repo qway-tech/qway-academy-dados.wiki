@@ -27,9 +27,9 @@ Nosso objetivo é criar uma trilha completa de aprendizagem, com:
 
 | Página | Descrição |
 |--------|-----------|
-| 👉 [Governança](./02 - Governança) | Regras, papéis, tipos de membros e decisões |
-| 👉 [Contribuição](./03 - Contribuição) | Como colaborar, enviar sugestões ou entrar para o time |
-| 👉 [Licença](./04 - Licença) | Entenda a licença aberta do conteúdo |
+| 👉 [Governança](./02---Governança) | Regras, papéis, tipos de membros e decisões |
+| 👉 [Contribuição](./03---Contribuição) | Como colaborar, enviar sugestões ou entrar para o time |
+| 👉 [Licença](./04---Licença) | Entenda a licença aberta do conteúdo |
 | 👉 [Candidatar-se como Colaborador(a)](https://github.com/qway-tech/qa2ts-brasil/issues/new?template=candidatura-colaborador.yml&title=%F0%9F%99%8B%20[Candidatura]%20Seu%20Nome%20%E2%80%93%20Papel) | Envie sua candidatura diretamente por issue |
 
 ---
