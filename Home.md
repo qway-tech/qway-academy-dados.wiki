@@ -1,3 +1,5 @@
+# 🇧🇷 QA₂TS-Brasil – Qualificação Aberta em QA e Teste de Software
+
 ## 🧭 Navegue pela Wiki
 
 | Página | Descrição |
