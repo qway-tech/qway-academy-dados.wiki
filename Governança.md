@@ -4,6 +4,19 @@ Este repositório é mantido de forma aberta, comunitária e transparente, com b
 
 ---
 
+## 🗂 Índice de Seções
+
+Use os links abaixo para navegar diretamente para as seções da Governança:
+
+- [👥 Tipos de Membros](#-tipos-de-membros)
+- [🧩 Papéis no Projeto](#-papéis-no-projeto)
+- [🗳️ Como se tornar um Membro Temporário](#️-como-se-tornar-um-membro-temporário)
+- [✅ Decisões e Votações](#-decisões-e-votações)
+- [🔁 Ciclo de Revisão](#-ciclo-de-revisão)
+- [📌 Transparência e Histórico](#-transparência-e-histórico)
+
+---
+
 ## 👥 Tipos de Membros
 
 A comunidade QA₂TS-Brasil é organizada em diferentes níveis de participação, com funções específicas para cada tipo de membro:
