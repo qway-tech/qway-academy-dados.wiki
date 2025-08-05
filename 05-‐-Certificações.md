@@ -26,9 +26,15 @@ Antes de tentar a certificação final, o(a) candidato(a) deve:
    - Reprovações exigem refazer o módulo ou revisar o conteúdo
 
 3. **Prova Final ou Desafio Técnico**
-   - Avaliação prática (individual) gerada aleatoriamente
-   - Corrigida e auditada por revisores da comunidade
-   - Resultados versionados em repositório público, sem exposição de dados sensíveis
+   - Avaliação prática (individual), gerada de forma aleatória
+   - O(a) participante realiza a prova por meio de um processo orientado e cria uma **Pull Request (PR)** em um repositório do projeto
+   - Cada PR será revisada por **dois revisores credenciados** da comunidade QA₂TS-Brasil
+   - A PR deve conter o material da prova, tempo de execução e informações de submissão (sem dados sensíveis)
+   - Aprovada a PR, os revisores registram:
+     - ✅ Resultado final
+     - 🕒 Metadados da tentativa (tempo, tentativas, data)
+     - 📄 Certificado digital vinculado ao usuário
+   - Todo o histórico é mantido publicamente no repositório do projeto, com versionamento e rastreabilidade total
 
 4. **Certificado Digital**
    - Emitido somente após aprovação na prova final
@@ -61,7 +67,7 @@ Esse processo evita tentativas aleatórias e reforça o aprendizado contínuo.
 ## 🔒 Transparência e Imparcialidade
 
 - Todo o histórico de tentativas, progresso e aprovação é versionado
-- Revisores independentes avaliam as provas práticas
+- Revisores independentes avaliam as provas práticas via Pull Requests
 - As decisões de aprovação ou reprovação são públicas e auditáveis
 - Nenhum dado sensível do candidato é exposto
 
