@@ -1,4 +1,4 @@
-#🧭 Governança do Projeto QA₂TS-Brasil
+# 🧭 Governança do Projeto QA₂TS-Brasil
 
 Este repositório é mantido de forma aberta, comunitária e transparente, com base em valores como colaboração, revisão por pares, inclusão e responsabilidade técnica. Todas as decisões estratégicas são tomadas publicamente, por meio de *Issues*, *Pull Requests* e deliberações registradas.
 
