@@ -30,7 +30,7 @@ Cada **trilha** contém um conjunto de **módulos**, compostos por **capítulos*
 
 ---
 
-## 🔧 Trilhas de Especialização Técnica
+## 🔧 Trilha de Especializações Técnicas
 
 > Para quem deseja aprofundar habilidades técnicas específicas de QA
 
@@ -59,7 +59,7 @@ Cada **trilha** contém um conjunto de **módulos**, compostos por **capítulos*
 
 ---
 
-## 🏛 Trilhas de Estratégia e Liderança
+## 🏛 Trilha de Estratégia e Liderança
 
 > Para profissionais que desejam atuar com visão sistêmica e impacto organizacional
 
