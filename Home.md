@@ -26,7 +26,7 @@ Apoiam esta iniciativa instituições que:
     <td width="33%" align="center" valign="middle">
       <img src="https://github.com/user-attachments/assets/d6beb057-eefb-49ac-af17-d72cb7fdb86d" style="max-width: 100%; height: auto;"><br>
       <strong><a href="https://www.qway.com.br">QWay</a></strong><br>
-      <sub>Comunidade global de QA e Testes de Software. Oferece cursos, mentorias, eventos e conteúdos técnicos para profissionais da área.</sub>
+      <sub>Comunidade global de QA e Testes de Software. Oferece conteúdo, cursos, mentorias, eventos e conteúdos técnicos para estudantes e profissionais da área.</sub>
     </td>
     <td width="33%" align="center" valign="middle">
       <!-- Futuro apoiador 2 -->
@@ -39,4 +39,4 @@ Apoiam esta iniciativa instituições que:
 
 ---
 
-**Feito com 💛 pela comunidade de QA no Brasil.**
+**Feito com ❤️ pela comunidade de QA no Brasil.**
