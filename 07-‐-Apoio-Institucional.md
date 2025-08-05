@@ -1,3 +1,5 @@
+# 🏢 Apoie esta iniciativa!
+
 O projeto **QA₂TS-Brasil** convida **empresas, instituições de ensino, comunidades e organizações públicas** a se tornarem **Apoiadoras Institucionais** desta iniciativa aberta, gratuita e comunitária de qualificação profissional em **Qualidade de Software e Testes**.
 
 ---
