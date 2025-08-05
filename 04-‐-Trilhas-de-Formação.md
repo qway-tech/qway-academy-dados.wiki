@@ -4,7 +4,7 @@ A formação do projeto **QA₂TS-Brasil** é organizada em três grandes frente
 
 | Tipo                        | Foco Principal                            | Equivalente ISTQB                              |
 |-----------------------------|--------------------------------------------|-----------------------------------------------|
-| 🟢 Fundamentos              | Conceitos essenciais de QA e Testes        | Core – Foundation Level (CTFL v4.0)           |
+| 📗 Fundamentos              | Conceitos essenciais de QA e Testes        | Core – Foundation Level (CTFL v4.0)           |
 | 🔧 Especializações Técnicas| Temas específicos e habilidades práticas   | Advanced Level e Specialist                   |
 | 🏛 Estratégia e Liderança  | Gestão da Qualidade, Métricas, Liderança   | Expert Level e Advanced Test Manager          |
 
@@ -12,9 +12,11 @@ Cada **trilha** contém um conjunto de **módulos**, compostos por **capítulos*
 
 ---
 
-## 🟢 Trilha de Fundamentos de QA e Testes de Software
+## 📗 Trilha de Fundamentos
 
 > Para iniciantes e profissionais em transição de carreira
+
+## 🔍 Módulo: Fundamentos de QA e Testes de Software
 
 **Baseada no syllabus CTFL v4.0**, adaptada à realidade brasileira:
 
@@ -34,7 +36,7 @@ Cada **trilha** contém um conjunto de **módulos**, compostos por **capítulos*
 
 > Para quem deseja aprofundar habilidades técnicas específicas de QA
 
-### ⚙️ Automação de Testes Web e API
+### ⚙️ Módulo: Automação de Testes Web e API
 
 - Fundamentos de automação
 - Selenium WebDriver, TestNG, Cypress
@@ -42,14 +44,14 @@ Cada **trilha** contém um conjunto de **módulos**, compostos por **capítulos*
 - Page Object Model (POM) e boas práticas
 - Integração em pipelines de CI/CD
 
-### 🚦 Testes de Performance e Segurança
+### 🚦 Módulo: Testes de Performance e Segurança
 
 - Apache JMeter: simulações de carga e stress
 - OWASP ZAP e Burp Suite: segurança em aplicações web
 - Métricas de performance e resposta
 - Testes em homologação e produção com controle de risco
 
-### 🚀 Testes Ágeis e Integração Contínua
+### 🚀 Módulo: Testes Ágeis e Integração Contínua
 
 - Agile Testing Quadrants
 - TDD, BDD e Specification by Example
@@ -63,14 +65,14 @@ Cada **trilha** contém um conjunto de **módulos**, compostos por **capítulos*
 
 > Para profissionais que desejam atuar com visão sistêmica e impacto organizacional
 
-### 📊 Gestão da Qualidade e Métricas
+### 📊 Módulo: Gestão da Qualidade e Métricas
 
 - QA, QC e Testes: diferenças e complementos
 - Métricas de processo e produto
 - KPIs, SLAs, SLOs e dashboards de qualidade
 - Auditorias, rastreabilidade e melhoria contínua
 
-### 🌱 Liderança Técnica e Comunicação Estratégica
+### 🌱 Módulo: Liderança Técnica e Comunicação Estratégica
 
 - Técnicas de mentoria e liderança em QA
 - Comunicação entre equipes técnicas e não técnicas
