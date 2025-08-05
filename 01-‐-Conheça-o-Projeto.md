@@ -1,42 +1,55 @@
-# 💡 Bem-vindo(a) ao projeto **QA₂TS-Brasil**!  
+# 💡 Bem-vindo(a) ao projeto **QA₂TS-Brasil**
 
-Aqui você encontra todas as informações sobre a estrutura, governança, contribuição e evolução do nosso projeto de qualificação aberta e gratuita em **Qualidade de Software (QA)**.
-
----
-
-## 🎯 Sobre o Projeto
-
-**QA₂TS-Brasil** é uma iniciativa:
-
-- **Open-source**, gratuita e colaborativa
-- Baseada em **boas práticas reais** e **normas internacionais**
-- Focada na **realidade brasileira**
-- Com um processo transparente, auditável e 100% comunitário
-
-Nosso objetivo é criar uma experiência completa de aprendizagem, com:
-
-- 📚 Módulos técnicos
-- ✅ Quizzes e simulados
-- 📄 Avaliações automatizadas e certificações gratuitas
+Este é o ponto de partida para entender a proposta, os pilares e o funcionamento do projeto **QA₂TS-Brasil** — uma iniciativa open-source, gratuita e colaborativa para formação em **Qualidade de Software (QA)**, construída por e para a comunidade brasileira.
 
 ---
 
-## 💡 Quer contribuir?
+## 🎯 O que é o QA₂TS?
 
-- Explore esta Wiki para entender o funcionamento do projeto
-- Participe das [Issues abertas](https://github.com/qway-tech/qa2ts-brasil/issues)
-- Envie sugestões, correções e ideias
-- Junte-se ao time por meio da sua [candidatura como colaborador(a)](https://github.com/qway-tech/qa2ts-brasil/issues/new?template=candidatura-colaborador.yml)
+**QA₂TS** significa:  
+_**Qualificação Aberta em QA e Teste de Software**_
+
+Um projeto educacional com foco em:
+
+- 🧠 **Boas práticas reais** do mercado de QA  
+- 📚 **Normas internacionais** como ISO/IEC/IEEE e ISTQB  
+- 🇧🇷 **Contexto brasileiro**, com linguagem acessível e aplicação prática  
+- 🔎 **Processo transparente**, com versionamento público no GitHub  
+- 🤝 **Contribuição comunitária** e revisão por pares  
+
+---
+
+## 📚 O que você vai encontrar aqui?
+
+Nossa estrutura é organizada em **Trilhas de Estudo e Certificação**, que reúnem:
+
+- Módulos com conteúdos teóricos, técnicos e exemplos práticos
+- Quizzes com correção automatizada e limites de tentativas
+- Avaliações finais (PRs) corrigidas por revisores credenciados
+- Certificados gratuitos, verificáveis e vinculados ao GitHub
+
+---
+
+## 🛠️ Como contribuir?
+
+Você pode:
+
+- Explorar esta Wiki para entender como o projeto funciona  
+- Acompanhar e participar das [issues abertas](https://github.com/qway-tech/qa2ts-brasil/issues)  
+- Sugerir melhorias, reportar erros ou revisar conteúdos  
+- Se candidatar como [colaborador(a) oficial do projeto](https://github.com/qway-tech/qa2ts-brasil/issues/new?template=candidatura-colaborador.yml)  
+
+> Todas as contribuições são bem-vindas — de conteúdo técnico a design, infraestrutura, comunicação e mentoria!
 
 ---
 
 ## 🧪 Em breve...
 
-- [ ] Publicação dos primeiros módulos de estudo
-- [ ] Sistema de quizzes com correção automatizada
-- [ ] Certificação gratuita com base comunitária
-- [ ] Página pública de progresso e ranking de participantes
+- [ ] Publicação das primeiras trilhas e módulos de estudo
+- [ ] Sistema de quizzes com correção automatizada por workflow
+- [ ] Certificações gratuitas, públicas e auditáveis
+- [ ] Página com progresso, tentativas e ranking da comunidade
 
 ---
 
-**Feito com 💛 pela comunidade de QA no Brasil.**
+**Feito com 💛 pela comunidade brasileira de QA.**
