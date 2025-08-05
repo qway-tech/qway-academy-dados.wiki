@@ -1,12 +1,13 @@
 # 🧭 Governança do Projeto QA₂TS-Brasil
 
-Este repositório é mantido de forma aberta, comunitária e transparente, com base em valores como colaboração, revisão por pares, inclusão e responsabilidade técnica. Todas as decisões estratégicas são tomadas publicamente, por meio de *Issues*, *Pull Requests* e deliberações registradas.
+Este repositório é mantido de forma **aberta**, **comunitária** e **transparente**, com base em valores como **colaboração**, **revisão por pares**, **inclusão** e **responsabilidade técnica**.  
+Todas as decisões estratégicas são tomadas publicamente, por meio de *Issues*, *Pull Requests* e deliberações documentadas.
 
 ---
 
 ## 🗂 Índice de Seções
 
-Use os links abaixo para navegar diretamente para as seções da Governança:
+Use os links abaixo para navegar pelas seções da Governança:
 
 - [👥 Tipos de Membros](#-tipos-de-membros)
 - [🧩 Papéis no Projeto](#-papéis-no-projeto)
@@ -19,106 +20,100 @@ Use os links abaixo para navegar diretamente para as seções da Governança:
 
 ## 👥 Tipos de Membros
 
-A comunidade QA₂TS-Brasil é organizada em diferentes níveis de participação, com funções específicas para cada tipo de membro:
+A comunidade QA₂TS-Brasil é organizada em diferentes níveis de participação, com responsabilidades específicas para cada tipo de membro:
 
 ### 🧱 Membro Fixo
 
-- Colaboradores centrais e fundadores com responsabilidade contínua sobre o projeto.
-- Não possuem rotatividade obrigatória.
-- Responsáveis por aprovar novos membros temporários e decisões críticas.
+- Colaboradores centrais ou fundadores com responsabilidade contínua.
+- Sem rotatividade obrigatória.
+- Aprovam novos membros temporários e decisões estruturais.
 - Permanecem enquanto estiverem ativos e engajados.
 
 ### ⏳ Membro Temporário
 
-- Participantes com mandato de **1 ano**, escolhidos por candidatura ou convite.
-- Atuam de forma ativa no desenvolvimento dos módulos, quizzes, infraestrutura ou apoio à comunidade.
-- Podem ser renovados, promovidos a membros fixos ou retornarem ao papel de colaborador geral após o mandato.
-- Avaliados com base em comprometimento, contribuições e colaboração com o time.
+- Mandato de **1 ano**, via candidatura ou convite.
+- Atuação prática no desenvolvimento de módulos, quizzes, infraestrutura ou suporte à comunidade.
+- Podem ser renovados, promovidos a fixos ou retornarem ao grupo de colaboradores gerais.
+- Avaliação com base em comprometimento e colaboração.
 
 ### 🏛️ Membro Honorário
 
-- Representantes de outras comunidades, instituições ou especialistas convidados.
-- Atuam como consultores em decisões estratégicas e iniciativas específicas.
-- Sem rotatividade obrigatória. A substituição é feita conforme contexto e convite.
+- Representantes de comunidades, instituições ou especialistas convidados.
+- Atuam como conselheiros estratégicos ou técnicos.
+- Sem rotatividade obrigatória. Substituição ocorre por contexto.
 
 ### 🤝 Colaborador Geral
 
-- Toda pessoa que contribui voluntariamente com ideias, correções, sugestões, revisão de conteúdo ou testes.
-- Pode se tornar membro temporário por meio de candidatura.
-- Participa livremente das discussões públicas, *Issues* e *Pull Requests*.
+- Toda pessoa que contribui pontualmente com sugestões, revisões, testes ou ideias.
+- Pode se candidatar para membro temporário.
+- Participa livremente das discussões públicas (*Issues* e *Pull Requests*).
 
 ---
 
 ## 🧩 Papéis no Projeto
 
-Dentro de cada tipo de membro, os participantes podem exercer um ou mais dos seguintes papéis:
+Cada membro pode exercer um ou mais dos papéis abaixo, de forma cumulativa e adaptável ao ciclo de colaboração:
 
 ### ✍️ Curador(a) de Conteúdo Técnico
-
-Cria, organiza e atualiza os módulos, syllabus e materiais de estudo.
+Responsável pela criação, organização e atualização dos módulos, syllabus e materiais de estudo.
 
 ### 🔎 Revisor(a) de Avaliações
-
-Valida questões de quizzes e provas, garantindo clareza e coerência pedagógica.
+Valida quizzes e provas, garantindo clareza, coerência e relevância pedagógica.
 
 ### 🧪 Criador(a) de Quizzes e Simulados
+Elabora perguntas, variantes e gabaritos com base nos módulos da trilha.
 
-Elabora perguntas e gabaritos com base nos módulos de ensino.
+### ⚙️ Desenvolvedor(a) de Infraestrutura
+Cria e mantém *workflows*, integrações com GitHub e sistemas de correção automatizada.
 
-### ⚙️ Desenvolvedor(a) de Ferramentas e Infraestrutura
+### 💬 Mentor(a) e Suporte à Comunidade
+Orienta participantes, responde dúvidas e contribui nos canais oficiais.
 
-Cuida dos *workflows*, automações, integrações com GitHub e infraestrutura de provas.
+### 📢 Comunicador(a) e Divulgador(a)
+Produz conteúdos para redes sociais, vídeos e materiais de engajamento.
 
-### 💬 Suporte e Mentoria à Comunidade
-
-Acompanha e orienta participantes, responde dúvidas e dá suporte em canais oficiais.
-
-### 📢 Comunicação e Divulgação
-
-Produz conteúdos para redes sociais, vídeos e materiais de engajamento da comunidade.
-
-### 🧭 Governança e Organização
-
-Organiza reuniões, toma decisões estratégicas e cuida da evolução do projeto.
-
-> Os papéis são cumulativos e flexíveis, e podem ser ajustados a cada ciclo de colaboração.
+### 🧭 Facilitador(a) de Governança
+Organiza reuniões, media decisões estratégicas e cuida da evolução organizacional.
 
 ---
 
 ## 🗳️ Como se tornar um Membro Temporário
 
-Se você deseja participar mais ativamente do QA₂TS-Brasil, candidate-se para exercer um ou mais papéis por meio do formulário oficial de candidatura via *Issue*:
+Deseja participar ativamente do projeto?  
+Candidate-se por meio do formulário oficial via *Issue*:
 
 👉 **[Clique aqui para se candidatar](https://github.com/qway-tech/qa2ts-brasil/issues/new?template=candidatura-colaborador.yml&title=%F0%9F%99%8B%20[Candidatura]%20Seu%20Nome%20%E2%80%93%20Papel)**
 
-Sua candidatura será avaliada com base na sua motivação, disponibilidade e experiência.
+A avaliação será baseada na sua motivação, disponibilidade e histórico de contribuição.
 
 ---
 
 ## ✅ Decisões e Votações
 
-- Todas as decisões relevantes são registradas em *Issues* com o rótulo `governanca`.
-- Membros Fixos têm direito a voto em decisões estruturais.
-- Membros Temporários participam de decisões operacionais e grupos de trabalho.
-- Membros Honorários atuam como conselheiros técnicos e estratégicos.
+- As decisões são registradas em *Issues* com o rótulo `governanca`.
+- **Membros Fixos** votam em decisões estruturais.
+- **Membros Temporários** atuam em decisões operacionais e grupos de trabalho.
+- **Honorários** contribuem com pareceres estratégicos.
 
 ---
 
 ## 🔁 Ciclo de Revisão
 
-- A cada **12 meses**, os Membros Temporários passam por avaliação.
-- Podem ser renovados, promovidos a Membros Fixos ou retornarem à comunidade geral.
-- Membros Fixos e Honorários não estão sujeitos a rotatividade obrigatória.
+- Membros Temporários são avaliados a cada **12 meses**.
+- Podem ser renovados, promovidos ou retornar à colaboração geral.
+- Fixos e Honorários não estão sujeitos à rotatividade obrigatória.
 
 ---
 
 ## 📌 Transparência e Histórico
 
-Todo o histórico de:
+Todo o histórico público do projeto é documentado neste repositório, incluindo:
 
-- Candidaturas
-- Decisões
-- Contribuições
-- Regras e mudanças de processo
+- Candidaturas e aprovações
+- Decisões e deliberações
+- Contribuições técnicas e organizacionais
+- Alterações de processo e evolução da governança
 
-... está documentado publicamente neste repositório, sob licença livre e colaborativa.
+> Este conteúdo está sob licença aberta e auditável por qualquer membro da comunidade.
+
+---
