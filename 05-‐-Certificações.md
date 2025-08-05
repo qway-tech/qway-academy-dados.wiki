@@ -8,29 +8,28 @@ Todo o processo é construído com participação da comunidade, revisão por pa
 
 ## ✅ Pré-requisitos
 
-Antes de tentar a certificação final, o(a) candidato(a) deve:
+Antes de solicitar a certificação final, é necessário:
 
-- Concluir todos os módulos da trilha correspondente
-- Obter aprovação nos quizzes obrigatórios de cada módulo
-- Estar de acordo com os termos de participação e ética do projeto
+- ✅ Concluir todos os **capítulos do módulo correspondente**
+- ✅ Ser aprovado(a) nos quizzes obrigatórios de cada capítulo
+- ✅ Estar de acordo com os termos de participação e ética do projeto
 
 ---
 
 ## 🧩 Etapas da Certificação
 
-1. **Estudo e Progresso nos Módulos**
-   - Cada módulo possui conteúdo técnico, materiais de apoio e quizzes de validação
+1. **Estudo e Progresso nos Capítulos**
+   - Cada capítulo possui conteúdo teórico, técnico, materiais de apoio e quizzes de validação
 
 2. **Quizzes e Avaliações Intermediárias**
    - Corrigidos automaticamente com número limitado de tentativas
-   - Reprovações exigem refazer o módulo ou revisar o conteúdo
+   - Reprovações exigem refazer o conteúdo ou revisar o capítulo
 
 3. **Prova Final ou Desafio Técnico**
    - Avaliação prática (individual), gerada de forma aleatória
-   - O(a) participante realiza a prova por meio de um processo orientado e cria uma **Pull Request (PR)** em um repositório do projeto
+   - O(a) participante realiza a prova por meio de um processo automatizado que cria um **Pull Request (PR)** no repositório do projeto
    - Cada PR será revisada por **dois revisores credenciados** da comunidade QA₂TS-Brasil
-   - A PR deve conter o material da prova, tempo de execução e informações de submissão (sem dados sensíveis)
-   - Aprovada a PR, os revisores registram:
+   - Aprovada a PR, o commit na branch Main registra:
      - ✅ Resultado final
      - 🕒 Metadados da tentativa (tempo, tentativas, data)
      - 📄 Certificado digital vinculado ao usuário
@@ -47,7 +46,7 @@ Antes de tentar a certificação final, o(a) candidato(a) deve:
 
 - Cada prova possui limite de tentativas (ex: 2 chances)
 - Após esgotar as tentativas, é necessário:
-  - Refazer os módulos indicados
+  - Refazer os capítulos indicados
   - Cumprir um **ciclo de recuperação**, com revisão e novos quizzes
 
 ---
@@ -56,7 +55,7 @@ Antes de tentar a certificação final, o(a) candidato(a) deve:
 
 Se o(a) participante for reprovado(a):
 
-- Deverá realizar novamente os conteúdos do módulo
+- Deverá realizar novamente os conteúdos do capítulo
 - Terá acesso a um novo conjunto de quizzes
 - Só então poderá solicitar nova tentativa de certificação
 
