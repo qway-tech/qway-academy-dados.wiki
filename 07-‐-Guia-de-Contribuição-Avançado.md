@@ -1,4 +1,4 @@
-# 🛠 Guia de Contribuição Avançado — QA₂TS-Brasil
+# 🛠 Guia de Contribuição Avançado
 
 Bem-vindo ao Guia de Contribuição Avançado do projeto QA₂TS-Brasil. Este documento tem como objetivo orientar colaboradores que desejam aprofundar seus conhecimentos e contribuir de forma mais eficiente e estruturada para o projeto, focando em processos e práticas avançadas.
 
