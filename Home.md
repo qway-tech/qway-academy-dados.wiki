@@ -26,13 +26,13 @@ A Wiki serve para registrar e manter **documentação viva**, útil para todos o
 - **[Processo de Trabalho](01-%E2%80%90-Processo-de-Trabalho)** — Como organizamos tarefas, comunicações e decisões.  
 - **[Arquitetura](02-%E2%80%90-Arquitetura)** — Visão de alto nível da arquitetura da plataforma.  
 - **[Solução Técnica](03-%E2%80%90-Solu%C3%A7%C3%A3o-T%C3%A9cnica)** — Tecnologias, frameworks, bibliotecas e integrações utilizadas.  
-- **[Configuração do Ambiente](03a-%E2%80%90-Configura%C3%A7%C3%A3o-do-Ambiente)** — Passos para instalar, configurar e rodar o projeto localmente.  
-- **[Estrutura do Repositório](04-%E2%80%90-Estrutura-do-Reposit%C3%B3rio)** — Organização de pastas e arquivos.  
-- **[Testes e Qualidade](05-%E2%80%90-Testes-e-Qualidade)** — Estratégia de testes, ferramentas e métricas.  
-- **[Guia de Contribuição Avançado](06-%E2%80%90-Guia-de-Contribui%C3%A7%C3%A3o-Avan%C3%A7ado)** — Fluxo completo para contribuição com código.  
-- **[Padrões e Convenções](07-%E2%80%90-Padr%C3%B5es-e-Conven%C3%A7%C3%B5es)** — Estilo de código, commits e documentação.  
-- **[Roadmap e Backlog Público](08-%E2%80%90-Roadmap-e-Backlog-P%C3%BAblico)** — Planejamento e progresso das funcionalidades.  
-- **[Referências e Recursos](09-%E2%80%90-Refer%C3%AAncias-e-Recursos)** — Links úteis, normas e materiais de apoio.  
+- **[Configuração do Ambiente](04-%E2%80%90-Configura%C3%A7%C3%A3o-do-Ambiente)** — Passos para instalar, configurar e rodar o projeto localmente.  
+- **[Estrutura do Repositório](05-%E2%80%90-Estrutura-do-Reposit%C3%B3rio)** — Organização de pastas e arquivos.  
+- **[Testes e Qualidade](06-%E2%80%90-Testes-e-Qualidade)** — Estratégia de testes, ferramentas e métricas.  
+- **[Guia de Contribuição Avançado](07-%E2%80%90-Guia-de-Contribui%C3%A7%C3%A3o-Avan%C3%A7ado)** — Fluxo completo para contribuição com código.  
+- **[Padrões e Convenções](08-%E2%80%90-Padr%C3%B5es-e-Conven%C3%A7%C3%B5es)** — Estilo de código, commits e documentação.  
+- **[Roadmap e Backlog Público](09-%E2%80%90-Roadmap-e-Backlog-P%C3%BAblico)** — Planejamento e progresso das funcionalidades.  
+- **[Referências e Recursos](10-%E2%80%90-Refer%C3%AAncias-e-Recursos)** — Links úteis, normas e materiais de apoio.  
 
 ---
 
