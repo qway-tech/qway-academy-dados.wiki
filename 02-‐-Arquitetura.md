@@ -53,33 +53,48 @@ A arquitetura segue um modelo **modular e distribuído**, composta por:
 
 ```mermaid
 flowchart TB
-  %% Pessoas
-  subgraph Pessoas ["Usuários"]
-    U["Estudante"]
-    R["Revisor(a)"]
+  subgraph User["👤 Usuário"]
+    UBrowser["Navegador Web"]
   end
 
-  %% Plataforma
-  subgraph Plataforma ["Plataforma"]
-    FE["Frontend (React + TS + Vite)"]
-    API["Backend / Functions — MVP planejado"]
+  subgraph FE["Frontend (Vite + React + TS)"]
+    FEApp["App SPA"]
   end
 
-  %% GitHub
-  subgraph GitHub ["GitHub"]
-    GHRepo["Repositório (Código + Dados JSON)"]
-    GHAuth["OAuth GitHub / PKCE"]
-    GHAct["GitHub Actions (CI/CD + Validação)"]
+  subgraph GH["GitHub"]
+    GHRepo["Repo: JSON de trilhas/quizzes\n+ artefatos públicos (Pages/Raw)"]
+    GHAPI["GitHub REST API\n(rate limits, ETag)"]
   end
 
-  U -->|Acessa portal| FE
-  R -->|Revisa/Interage| FE
+  subgraph CI["GitHub Actions (CI/CD)"]
+    Build["Build & Test"]
+    Publish["Publicar artefatos (ex.: Pages/storage)"]
+  end
 
-  FE -->|Login OAuth 2.0 + PKCE| GHAuth
-  FE -->|Consome APIs| API
+  %% Opcional
+  subgraph BE["Backend / Edge Proxy (Opcional)"]
+    BEApi["/api (Express/Edge/Serverless)\nCache, ETag, schema validation,\nrate limit, ocultar segredos"]
+  end
 
-  API -->|Leitura/Escrita via PR| GHRepo
-  FE -. Leitura (público) .-> GHRepo
+  subgraph OAuth["GitHub OAuth (Login)\nPKCE"]
+    OAuthAuth["Authorize"]
+  end
 
-  GHAct -->|Valida JSON Schema, testes e build| GHRepo
-  GHRepo -->|Artefatos/preview| FE
+  %% Fluxos principais
+  UBrowser --> FEApp
+
+  %% Caminho A: Direto do FE -> GitHub (sem backend)
+  FEApp -. "A) Leitura pública (JSON/RAW)" .-> GHRepo
+  FEApp -. "A) REST com ETag" .-> GHAPI
+
+  %% Caminho B: Via Backend/Proxy
+  FEApp -->|B) fetch /api/*| BEApi
+  BEApi -->|Leitura/Cache| GHAPI
+  BEApi -->|Leitura pública| GHRepo
+
+  %% Login
+  FEApp -->|OAuth PKCE| OAuthAuth
+
+  %% CI/CD
+  GHRepo --> Build --> Publish
+  Publish --> GHRepo
