@@ -1,48 +1,45 @@
-# 🇧🇷 QA₂TS-Brasil – Qualificação Aberta em QA e Teste de Software
+# 🏠 QA₂TS-Brasil – Documentação do Projeto
 
-## 🧭 Navegue pela Wiki
-
-| Página | Descrição |
-|--------|-----------|
-| 👉 [💡 Conheça o Projeto](./01-‐-Conhe%C3%A7a-o-Projeto) | Visão geral, objetivos e pilares da iniciativa QA₂TS-Brasil |
-| 👉 [🧭 Governança](./02-‐-Governan%C3%A7a) | Regras, papéis, tipos de membros e decisões |
-| 👉 [🤝 Contribuição](./03-‐-Contribui%C3%A7%C3%A3o) | Como colaborar, enviar sugestões ou entrar para o time |
-| 👉 [🧠 Trilhas de Formação](./04-‐-Trilhas-de-Forma%C3%A7%C3%A3o) | Estrutura completa das trilhas e módulos de certificação |
-| 👉 [🎓 Certificações](./05-‐-Certifica%C3%A7%C3%B5es) | Entenda o processo, etapas e emissão de certificados |
-| 👉 [📜 Licença](./06-‐-Licen%C3%A7a) | Entenda a licença aberta do conteúdo |
-| 👉 [🏢 Apoio Institucional](./07-‐-Apoio-Institucional) | Empresas e organizações que apoiam o projeto |
-| 👉 [🗳️ Torne-se um(a) Colaborador(a)](https://github.com/qway-tech/qa2ts-brasil/issues/new?template=candidatura-colaborador.yml&title=%F0%9F%99%8B%20[Candidatura]%20Seu%20Nome%20%E2%80%93%20Papel) | Envie sua candidatura diretamente por issue |
+Bem-vindo(a) à Wiki do **QA₂TS-Brasil**!  
+Este espaço é dedicado à **documentação viva e colaborativa** do projeto, com informações técnicas, operacionais e organizacionais necessárias para o desenvolvimento e evolução da plataforma.
 
 ---
 
-## 🏛️ Instituições Apoiadoras
-
-Apoiam esta iniciativa instituições que:
-
-- Valorizam a qualificação aberta e transparente
-- Reconhecem as certificações QA₂TS como parte de seus critérios de avaliação
-- Compartilham os valores de ética, acessibilidade e boas práticas no mercado de QA
-
-<table>
-  <tr>
-    <td width="33%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/d6beb057-eefb-49ac-af17-d72cb7fdb86d" style="max-width: 100%; height: auto;"><br>
-      <strong><a href="https://www.qway.com.br">QWay</a></strong><br>
-      <sub>Comunidade global de QA e Testes de Software. Oferece cursos, mentorias, eventos e conteúdos técnicos para profissionais da área.</sub>
-    </td>
-    <td width="33%" align="center" valign="middle">
-      <strong>📣 Sua instituição aqui!</strong><br>
-      <sub>Apoie a iniciativa QA₂TS e tenha sua marca reconhecida como parceira da qualificação aberta em QA.</sub><br>
-      <a href="https://github.com/qway-tech/qa2ts-brasil/wiki/07-%E2%80%90-Apoio-Institucional">💬 Saiba como apoiar</a>
-    </td>
-    <td width="33%" align="center" valign="middle">
-      <strong>📣 Seja um apoiador!</strong><br>
-      <sub>Mostre seu compromisso com a educação técnica e ética no mercado de QA. Apoio gratuito e com destaque institucional.</sub><br>
-      <a href="https://github.com/qway-tech/qa2ts-brasil/issues/new?template=apoio-institucional.yml&title=%F0%9F%8F%A2%20[Apoio]%20Nome%20da%20Institui%C3%A7%C3%A3o">💬 Apoie agora</a>
-    </td>
-  </tr>
-</table>
+## 📌 Objetivo da Wiki
+- Centralizar documentação técnica e de negócios.
+- Registrar decisões arquiteturais e de design.
+- Facilitar a colaboração entre membros do time.
+- Garantir histórico das decisões e evolução do projeto.
 
 ---
 
-**Feito com ❤️ pela comunidade de QA no Brasil.**
+## 📂 Estrutura da Wiki
+
+| Seção | Descrição |
+|-------|-----------|
+| [Way of Working](./Way-of-Working) | Padrões de trabalho, processos, reuniões, ferramentas. |
+| [Arquitetura do Sistema](./Arquitetura-do-Sistema) | Visão geral da arquitetura, diagramas, integrações. |
+| [Solução Técnica](./Solucao-Tecnica) | Tecnologias escolhidas, stack, configuração de ambientes. |
+| [Backlog & Roadmap](./Backlog-e-Roadmap) | Lista de entregas planejadas e progresso. |
+| [Requisitos de Negócio](./Requisitos-de-Negocio) | Regras de negócio e objetivos funcionais. |
+| [Decisões de Arquitetura (ADR)](./ADRs) | Registro das decisões arquiteturais com histórico. |
+
+---
+
+## 🤝 Contribuição
+
+- Todos os membros podem propor atualizações na Wiki.
+- Cada mudança deve ter **data** e **autor**.
+- Revisões críticas devem ser discutidas em *Issues* antes de alteração.
+
+---
+
+## 📢 Observações Importantes
+
+- Esta Wiki complementa a [documentação institucional](../docs) presente no repositório.
+- A documentação aqui será atualizada de acordo com o avanço do projeto.
+- O acesso e edição seguem as regras do [Way of Working](./Way-of-Working).
+
+---
+
+Feito com ❤️ pela comunidade brasileira de QA
