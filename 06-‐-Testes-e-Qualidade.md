@@ -1,184 +1,141 @@
-# 🧪 Testes e Qualidade — QA₂TS-Brasil
+# 🛠 Guia de Contribuição Avançado — QA₂TS-Brasil
 
-Este documento apresenta como o projeto **QA₂TS-Brasil** garante a qualidade de seu código e produto final, descrevendo práticas, ferramentas e organização dos testes implementados no repositório.
+Bem-vindo ao Guia de Contribuição Avançado do projeto QA₂TS-Brasil. Este documento tem como objetivo auxiliar colaboradores que desejam aprofundar seus conhecimentos e contribuir de forma mais eficiente e estruturada para o projeto.
 
-O objetivo é manter um padrão elevado de qualidade técnica, garantir confiabilidade nas entregas e facilitar a colaboração entre contribuintes.
+## Índice
 
----
-
-## 🎯 Objetivos dos Testes no Projeto
-
-- Garantir que o código entregue funcione conforme o esperado
-- Detectar regressões rapidamente
-- Assegurar acessibilidade, usabilidade e compatibilidade
-- Facilitar contribuições seguras através de PRs testadas
-- Manter cobertura mínima acordada pela comunidade
+- [⚙️ Configuração do Ambiente](#-configuração-do-ambiente)
+- [🔄 Fluxo de Trabalho Git Avançado](#-fluxo-de-trabalho-git-avançado)
+- [🎨 Padrões de Código e Estilo](#-padrões-de-código-e-estilo)
+- [🧪 Testes Automatizados](#-testes-automatizados)
+- [📚 Documentação](#-documentação)
+- [💡 Boas Práticas](#-boas-práticas)
+- [🏁 Observações Finais](#-observações-finais)
 
 ---
 
-## 🛠 Tipos de Testes Adotados
+## ⚙️ Configuração do Ambiente
 
-No desenvolvimento deste projeto, utilizamos diferentes tipos de testes, cada um com seu papel:
+Os detalhes completos de configuração do ambiente estão documentados na página:
 
-| Tipo de Teste | Ferramentas | Objetivo |
-|---|---|---|
-| **Testes Unitários** | Jest, React Testing Library | Validar comportamento isolado de componentes e funções |
-| **Testes de Integração** | Jest, MSW (Mock Service Worker) | Verificar se diferentes partes da aplicação funcionam juntas |
-| **Testes de Acessibilidade** | jest-axe | Garantir conformidade com padrões de acessibilidade |
-| **Testes de Fluxo** | React Testing Library, MSW | Validar jornadas completas do usuário |
-| **Testes End-to-End (planejado)** | Playwright ou Cypress | Simular o uso real no navegador, cobrindo o fluxo completo |
-
-> Observação: E2E ainda não está habilitado neste repositório; permanecerá no roadmap até definirmos os fluxos críticos.
+[🔗 Configuração do Ambiente — QA₂TS-Brasil](04-%E2%80%90-Configura%C3%A7%C3%A3o-do-Ambiente)
 
 ---
 
-## 📂 Organização dos Arquivos de Teste
+## 🔄 Fluxo de Trabalho Git Avançado
 
-A organização dos testes no projeto segue convenções para facilitar a localização e manutenção.
+Para manter a organização e qualidade do código, siga o fluxo de trabalho Git descrito:
 
-### 📂 Organização (frontend)
+1. **Branching Model**  
+   - `main`: branch principal, código estável para produção  
+   - `develop`: branch de desenvolvimento integrada  
+   - `feature/*`: branches para novas funcionalidades  
+   - `bugfix/*`: branches para correção de bugs  
+   - `release/*`: branches para preparação de releases
 
-    apps/plataforma/frontend/src/
-    ├── __tests__/
-    │   ├── App.test.tsx
-    │   ├── Login.a11y.test.tsx
-    │   ├── Login.flow.test.tsx
-    │   ├── Login.test.tsx
-    │   ├── Navbar.a11y.test.tsx
-    │   └── Navbar.test.tsx
-    ├── test-utils/
-    │   └── renderWithProviders.tsx
-    └── (demais arquivos do app)
+2. **Criar uma Branch de Funcionalidade**
 
-- A pasta `__tests__` concentra testes unitários, de integração, acessibilidade e de fluxo.
-- A pasta `test-utils` contém utilitários compartilhados (ex.: `renderWithProviders` com `MemoryRouter` e `AuthProvider`).
+   ```bash
+   git checkout develop
+   git pull origin develop
+   git checkout -b feature/nome-da-funcionalidade
+   ```
 
-### 📂 Organização (backend)
+3. **Commit e Push**
 
-    apps/plataforma/backend/src/
-    └── index.ts
+   Use mensagens de commit padronizadas seguindo o formato:
 
-- O backend ainda não possui suíte de testes. Quando introduzirmos rotas/serviços, adotaremos **Vitest/Jest + Supertest** para testes de API.
+   ```
+   tipo(escopo): descrição breve
 
----
+   corpo opcional
+   ```
 
-## 🔧 Ferramentas e Configuração
+   Exemplos de tipos:
 
-Principais dependências utilizadas para testes e qualidade:
+   | Tipo     | Descrição                              |
+   | -------- | ------------------------------------ |
+   | feat     | Nova funcionalidade                   |
+   | fix      | Correção de bug                      |
+   | docs     | Alterações na documentação           |
+   | style    | Formatação, falta de ponto e vírgula, etc. |
+   | refactor | Refatoração sem adição nem correção  |
+   | test     | Adição ou correção de testes         |
+   | chore    | Atualização de tarefas auxiliares    |
 
-- **Jest** — runner de testes para TypeScript
-- **React Testing Library** — testes de componentes focados em comportamento do usuário
-- **jest-axe** — verificação automatizada de acessibilidade (a11y)
-- **MSW (Mock Service Worker)** — mock de requisições HTTP em testes
-- **ESLint + Prettier** — padronização de código
-- **Husky + lint-staged** — checagens automáticas em pré-commit
-- **TypeScript** — tipagem estática e segurança de tipos
+4. **Pull Request**
 
-Configurações relevantes vivem em:
-- Frontend: `apps/plataforma/frontend/jest.config.cjs`, `jest.setup.js`, `eslint.config.js`, `tsconfig.jest.json`
-- Backend: `apps/plataforma/backend/eslint.config.js` (testes a adicionar futuramente)
+   - Faça o push da branch:
 
----
+     ```bash
+     git push origin feature/nome-da-funcionalidade
+     ```
 
-## ▶️ Executando Testes
-
-Rodar todos os testes:
-
-    npm test
-
-Rodar testes em modo observação contínua:
-
-    npm run test:watch
-
-Gerar relatório de cobertura (frontend):
-
-    npm run test:coverage
-
-> Dica: na raiz do projeto, os scripts agregam os workspaces. Caso necessário, você pode executar diretamente em um app com `npm --prefix apps/plataforma/frontend run test`.
+   - Abra um Pull Request (PR) para a branch `develop`  
+   - Descreva as mudanças e referencie issues relacionadas  
+   - Aguarde revisão e aprovação
 
 ---
 
-## ✅ Critérios de Qualidade (DoD — Definition of Done)
+## 🎨 Padrões de Código e Estilo
 
-Uma mudança é considerada pronta quando:
+Para garantir a consistência do código, siga os padrões abaixo:
 
-- Passa em **typecheck**, **lint** e **testes** no CI
-- Inclui/atualiza **testes relevantes** (unit, integração, a11y quando aplicável)
-- Documentação afetada foi atualizada (Wiki ou `/docs`)
-- O PR referencia a Issue e descreve claramente _o quê_ mudou e _como validar_
-
----
-
-## 📈 Cobertura de Testes
-
-- A cobertura é verificada pelo comando `npm run test:coverage` (frontend)
-- O objetivo mínimo será debatido e definido pela comunidade (ex.: 70% linhas/branches por módulo crítico)
-- PRs que reduzirem a cobertura abaixo do mínimo acordado devem incluir testes adicionais ou justificativa técnica documentada
+- Utilize **ESLint** com as regras configuradas no projeto  
+- Formate o código com **Prettier** antes de cada commit  
+- Nomes de variáveis e funções devem estar em camelCase  
+- Classes devem usar PascalCase  
+- Comentários devem ser claros e objetivos, preferencialmente em português
 
 ---
 
-## 🔄 Integração Contínua (CI)
+## 🧪 Testes Automatizados
 
-O projeto utiliza **GitHub Actions** para:
+O projeto utiliza testes automatizados para garantir a qualidade do código.
 
-- Executar **lint** e **testes** a cada Pull Request
-- Bloquear merges em caso de falhas
-- (Futuro) Publicar relatórios de cobertura e artefatos (ex.: HTML de cobertura)
+- **Framework**: Jest  
+- **Localização dos testes**: dentro da pasta `__tests__` ou arquivos com `.test.js`  
+- **Rodar os testes**:
 
----
+  ```bash
+  npm test
+  ```
 
-## 🧪 Padrões de Testes (frontend)
-
-- Preferir **`screen.getByRole`** e *queries* semânticas do Testing Library
-- Desencorajar `querySelector`/`getByTestId` (usar somente quando não houver alternativa semântica)
-- **MSW** para mocks de rede — nada de `fetch` stubado manualmente
-- Para comportamento de navegação, simular cliques/teclas com `userEvent`
-- Acessibilidade: rodar `axe` em elementos/containers de páginas principais
-
----
-
-## 🧭 Fluxos Cobertos (atual)
-
-- Navbar: renderização e acessibilidade
-- Login: botão OAuth, fluxo até serviço de autenticação (com mocks)
-- App shell: renderização do layout principal
-
-> Novos fluxos (quiz, resultado, certificado) terão testes incrementais conforme implementação.
+- **Cobertura de testes**: Mantenha cobertura mínima de 80% para novas funcionalidades  
+- **Escreva testes para**:  
+  - Funções críticas  
+  - Novas funcionalidades  
+  - Correções de bugs
 
 ---
 
-## 🧹 Lint e Formatação
+## 📚 Documentação
 
-Executar lint agregado:
+Manter a documentação atualizada é fundamental:
 
-    npm run lint
-
-Corrigir problemas automaticamente:
-
-    npm run lint:fix
-
-Formatar com Prettier:
-
-    npm run format
-
-> Observação: o ESLint do frontend segue a configuração moderna (ESLint v9). Caso veja aviso sobre `.eslintignore`, a migração para `ignores` em `eslint.config.js` já está planejada.
+- Documente novas funcionalidades no arquivo `README.md` ou na Wiki  
+- Use exemplos de código sempre que possível  
+- Atualize diagramas e fluxogramas conforme necessário  
+- Para documentação técnica, utilize comentários JSDoc
 
 ---
 
-## 🔐 Segurança em Testes
+## 💡 Boas Práticas
 
-- Não vazar **segredos** em testes ou snapshots
-- Evitar dependência de **ambiente externo** (tests devem ser determinísticos/offline)
-- Dados mockados devem ser **anônimos** e realistas
-
----
-
-## 📚 Links Úteis
-
-- [Processo de Trabalho](01-%E2%80%90-Processo-de-Trabalho)
-- [Arquitetura](02-%E2%80%90-Arquitetura)
-- [Solução Técnica](03-%E2%80%90-Solu%C3%A7%C3%A3o-T%C3%A9cnica)
+- Faça commits pequenos e frequentes  
+- Revise seu código antes de submeter PR  
+- Utilize ferramentas de análise estática para detectar problemas antecipadamente  
+- Comunique-se claramente nas descrições de PR e issues  
+- Participe das discussões para melhorar o projeto
 
 ---
 
-**Feito com 💛 pela comunidade brasileira de QA.**
+## 🏁 Observações Finais
+
+Contribuir para o QA₂TS é uma oportunidade para crescer profissionalmente e colaborar com uma comunidade ativa. Siga este guia para garantir que suas contribuições sejam integradas com qualidade e eficiência.
+
+Obrigado por contribuir!
+
+---
+
+*Este documento é mantido pela equipe de desenvolvimento do projeto QA₂TS e está sujeito a atualizações.*
