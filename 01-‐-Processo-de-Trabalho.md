@@ -23,7 +23,7 @@ Este documento define **como organizamos nosso trabalho** no **QA₂TS-Brasil**,
 |------|-----|
 | **Issues** | Registro de tarefas, bugs, RFCs/ideias e discussões. |
 | **Pull Requests (PRs)** | Propostas de alteração no código, infraestrutura ou documentação. |
-| **Projects** | Backlog e roadmap organizados por status e prioridade ([ver Roadmap e Backlog Público](08-%E2%80%90-Roadmap-e-Backlog-P%C3%BAblico)). |
+| **Projects** | Backlog e roadmap organizados por status e prioridade ([ver Roadmap e Backlog Público](09-%E2%80%90-Roadmap-e-Backlog-P%C3%BAblico)). |
 | **Wiki** | Documentação técnica e operacional do projeto. |
 | **`/docs`** | Documentação institucional voltada a usuários e empresas. |
 
