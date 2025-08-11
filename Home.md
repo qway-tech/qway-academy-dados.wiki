@@ -1,45 +1,45 @@
-# 🏠 QA₂TS-Brasil – Documentação do Projeto
+# 🏠 Página Inicial da Wiki — QA₂TS-Brasil
 
-Bem-vindo(a) à Wiki do **QA₂TS-Brasil**!  
-Este espaço é dedicado à **documentação viva e colaborativa** do projeto, com informações técnicas, operacionais e organizacionais necessárias para o desenvolvimento e evolução da plataforma.
+Bem-vindo(a) à **Wiki** do projeto **QA₂TS-Brasil**.  
+Aqui você encontrará **a documentação técnica e operacional** que orienta o desenvolvimento, manutenção e evolução desta iniciativa open-source de **Qualidade de Software e Testes**.  
 
----
-
-## 📌 Objetivo da Wiki
-- Centralizar documentação técnica e de negócios.
-- Registrar decisões arquiteturais e de design.
-- Facilitar a colaboração entre membros do time.
-- Garantir histórico das decisões e evolução do projeto.
+📌 **Importante:**  
+Informações institucionais sobre missão, governança, apoio e documentação das trilhas e certificações estão disponíveis no diretório [`docs/`](../tree/main/docs) do repositório.
 
 ---
 
-## 📂 Estrutura da Wiki
+## 🎯 Objetivo desta Wiki
 
-| Seção | Descrição |
-|-------|-----------|
-| [Way of Working](./Way-of-Working) | Padrões de trabalho, processos, reuniões, ferramentas. |
-| [Arquitetura do Sistema](./Arquitetura-do-Sistema) | Visão geral da arquitetura, diagramas, integrações. |
-| [Solução Técnica](./Solucao-Tecnica) | Tecnologias escolhidas, stack, configuração de ambientes. |
-| [Backlog & Roadmap](./Backlog-e-Roadmap) | Lista de entregas planejadas e progresso. |
-| [Requisitos de Negócio](./Requisitos-de-Negocio) | Regras de negócio e objetivos funcionais. |
-| [Decisões de Arquitetura (ADR)](./ADRs) | Registro das decisões arquiteturais com histórico. |
+A Wiki serve para registrar e manter **documentação viva**, útil para todos os colaboradores do projeto, incluindo:
 
----
-
-## 🤝 Contribuição
-
-- Todos os membros podem propor atualizações na Wiki.
-- Cada mudança deve ter **data** e **autor**.
-- Revisões críticas devem ser discutidas em *Issues* antes de alteração.
+- Forma de trabalho e processos internos  
+- Padrões e boas práticas adotadas  
+- Arquitetura e solução técnica  
+- Decisões técnicas (ADRs)  
+- Backlog, milestones e status das entregas  
+- Orientações para configuração e contribuição no código  
 
 ---
 
-## 📢 Observações Importantes
+## 📑 Índice da Wiki
 
-- Esta Wiki complementa a [documentação institucional](../docs) presente no repositório.
-- A documentação aqui será atualizada de acordo com o avanço do projeto.
-- O acesso e edição seguem as regras do [Way of Working](./Way-of-Working).
+- **[Forma de Trabalho (Way of Working)](Forma-de-Trabalho)** — Como organizamos tarefas, comunicações e decisões.  
+- **[Arquitetura](Arquitetura)** — Visão de alto nível da arquitetura da plataforma.  
+- **[Solução Técnica](Solucao-Tecnica)** — Tecnologias, frameworks, bibliotecas e integrações utilizadas.  
+- **[Guia de Configuração do Ambiente](Configuracao-do-Ambiente)** — Passos para rodar o projeto localmente.  
+- **[Padrões de Código e Revisão](Padroes-de-Codigo-e-Revisao)** — Convenções, estilo e processo de PRs.  
+- **[Backlog e Roadmap](https://github.com/qway-tech/qa2ts-brasil/projects)** — Planejamento e progresso das funcionalidades.  
 
 ---
 
-Feito com ❤️ pela comunidade brasileira de QA
+## 🤝 Como contribuir
+
+Se você deseja colaborar, siga estes passos:
+
+1. Leia a página [Forma de Trabalho](Forma-de-Trabalho).  
+2. Confira as tarefas abertas no [Backlog e Roadmap](https://github.com/qway-tech/qa2ts-brasil/projects).  
+3. Participe das discussões em *Issues* e *Pull Requests*.  
+
+---
+
+Feito com 💛 pela comunidade brasileira de QA.
