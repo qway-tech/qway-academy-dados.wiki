@@ -54,13 +54,13 @@ A arquitetura segue um modelo **modular e distribuído**, composta por:
 ```mermaid
 flowchart TB
   %% Pessoas
-  subgraph Pessoas ["Pessoas"]
-    U["Usuário/Participante"]
+  subgraph Pessoas ["Usuários"]
+    U["Estudante"]
     R["Revisor(a)"]
   end
 
   %% Plataforma
-  subgraph Plataforma ["Plataforma QA₂TS-Brasil"]
+  subgraph Plataforma ["Plataforma"]
     FE["Frontend (React + TS + Vite)"]
     API["Backend / Functions — MVP planejado"]
   end
