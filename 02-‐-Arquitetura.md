@@ -62,33 +62,33 @@ flowchart TB
   end
 
   subgraph GH["GitHub"]
-    GHRepo["Repo: JSON de trilhas/quizzes\n+ artefatos públicos (Pages/Raw)"]
-    GHAPI["GitHub REST API\n(rate limits, ETag)"]
+    GHRepo["Repo: JSON/artefatos públicos (Pages/Raw)"]
+    GHAPI["GitHub REST API (ETag/Rate limit)"]
   end
 
   subgraph CI["GitHub Actions (CI/CD)"]
     Build["Build & Test"]
-    Publish["Publicar artefatos (ex.: Pages/storage)"]
+    Publish["Publicar artefatos"]
   end
 
   %% Opcional
   subgraph BE["Backend / Edge Proxy (Opcional)"]
-    BEApi["/api (Express/Edge/Serverless)\nCache, ETag, schema validation,\nrate limit, ocultar segredos"]
+    BEApi["/api — Cache, ETag, schema validation,\nrate limit, segredos"]
   end
 
-  subgraph OAuth["GitHub OAuth (Login)\nPKCE"]
-    OAuthAuth["Authorize"]
+  subgraph OAuth["GitHub OAuth (PKCE)"]
+    OAuthAuth["/authorize"]
   end
 
   %% Fluxos principais
   UBrowser --> FEApp
 
   %% Caminho A: Direto do FE -> GitHub (sem backend)
-  FEApp -. "A) Leitura pública (JSON/RAW)" .-> GHRepo
-  FEApp -. "A) REST com ETag" .-> GHAPI
+  FEApp -.->|A) Leitura pública (JSON/RAW)| GHRepo
+  FEApp -.->|A) REST com ETag| GHAPI
 
   %% Caminho B: Via Backend/Proxy
-  FEApp -->|B) fetch /api/*| BEApi
+  FEApp -->|B) fetch /api/\*| BEApi
   BEApi -->|Leitura/Cache| GHAPI
   BEApi -->|Leitura pública| GHRepo
 
@@ -96,5 +96,6 @@ flowchart TB
   FEApp -->|OAuth PKCE| OAuthAuth
 
   %% CI/CD
-  GHRepo --> Build --> Publish
+  GHRepo --> Build
+  Build --> Publish
   Publish --> GHRepo
