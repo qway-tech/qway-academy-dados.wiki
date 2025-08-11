@@ -23,7 +23,7 @@ A Wiki serve para registrar e manter **documentação viva**, útil para todos o
 
 ## 📑 Índice da Wiki
 
-- **[Processo de Trabalho (Way of Working)](01---Processo-de-Trabalho)** — Como organizamos tarefas, comunicações e decisões.  
+- **[Processo de Trabalho (Way of Working)](01-‐-Processo-de-Trabalho)** — Como organizamos tarefas, comunicações e decisões.  
 - **[Arquitetura](Arquitetura)** — Visão de alto nível da arquitetura da plataforma.  
 - **[Solução Técnica](Solucao-Tecnica)** — Tecnologias, frameworks, bibliotecas e integrações utilizadas.  
 - **[Guia de Configuração do Ambiente](Configuracao-do-Ambiente)** — Passos para rodar o projeto localmente.  
