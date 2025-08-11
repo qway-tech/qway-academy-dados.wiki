@@ -79,7 +79,7 @@ flowchart TB
   FE -->|Consome APIs| API
 
   API -->|Leitura/Escrita via PR| GHRepo
-  FE -.->|Leitura (público)| GHRepo
+  FE -. Leitura (público) .-> GHRepo
 
   GHAct -->|Valida JSON Schema, testes e build| GHRepo
   GHRepo -->|Artefatos/preview| FE
