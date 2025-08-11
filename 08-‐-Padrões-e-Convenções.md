@@ -1,61 +1,87 @@
-# 🏢 Apoie esta iniciativa!
+# 📏 Padrões e Convenções — QA₂TS-Brasil
 
-O projeto **QA₂TS-Brasil** convida **empresas, instituições de ensino, comunidades e organizações públicas** a se tornarem **Apoiadoras Institucionais** desta iniciativa aberta, gratuita e comunitária de qualificação profissional em **Qualidade de Software e Testes**.
-
----
-
-## 💡 Por que apoiar?
-
-- **Credibilidade social**: demonstre compromisso com educação aberta e ética na tecnologia
-- **Responsabilidade técnica**: fortaleça a qualidade no setor de software com base em boas práticas
-- **Visibilidade institucional**: sua marca será destacada nas páginas oficiais do projeto
-- **Iniciativa sem fins lucrativos**: todo o conteúdo é aberto e gratuito, com licenças permissivas
+Este documento é um guia rápido de referência sobre os principais padrões e convenções adotados no projeto QA₂TS-Brasil. Para informações mais detalhadas, consulte o [Guia de Contribuição Avançado](Guia-de-Contribuicao-Avancado).
 
 ---
 
-## 🤝 Como funciona o apoio
+## 🌿 Estrutura de Branches
 
-Ser um Apoiador Institucional significa:
+Para garantir um fluxo de trabalho organizado e eficiente, siga o modelo de branches abaixo:
 
-- **Reconhecer publicamente** o valor da iniciativa QA₂TS-Brasil
-- **Adotar (total ou parcialmente)** as certificações como **critério de avaliação complementar** em processos seletivos, programas de estágio, bolsas ou formação interna
-- **Compartilhar o projeto com sua comunidade ou rede de talentos**
+| Branch           | Descrição                               |
+| ---------------- | ------------------------------------- |
+| `main`           | Código estável e pronto para produção |
+| `develop`        | Branch de desenvolvimento integrada   |
+| `feature/*`      | Desenvolvimento de novas funcionalidades |
+| `bugfix/*`       | Correção de bugs                      |
+| `release/*`      | Preparação para lançamentos           |
 
-> Nenhum apoio envolve custos financeiros ou obrigações contratuais.
-
----
-
-## 🧾 O que oferecemos em troca
-
-- Exibição da marca e link da instituição na **página oficial de apoiadores**
-- Selo de "Apoiador QA₂TS-Brasil" (para uso em redes sociais ou site institucional)
-- Possibilidade de indicar membros honorários para o Conselho QA₂TS
-- Acesso antecipado a conteúdos, provas e estrutura de certificação
+> Para instruções detalhadas sobre criação e gerenciamento de branches, consulte o [Guia de Contribuição Avançado](Guia-de-Contribuicao-Avancado).
 
 ---
 
-## 🛤️ Caminhos de apoio
+## 📝 Convenções de Commits
 
-- **Empresas de tecnologia** → podem adotar as certificações como referência ou incentivo para QA Internos
-- **Instituições de ensino** → podem divulgar os materiais como recurso gratuito para alunos
-- **Comunidades e ONGs** → podem colaborar na inclusão de jovens e novos profissionais
-- **Serviços públicos e órgãos reguladores** → podem reconhecer a certificação como iniciativa de boas práticas nacionais
+Use mensagens de commit padronizadas para facilitar o entendimento do histórico. O formato recomendado é:
+
+```
+tipo(escopo): descrição breve
+
+corpo opcional
+```
+
+### Tipos de commit
+
+| Tipo     | Descrição                              |
+| -------- | ------------------------------------ |
+| feat     | Nova funcionalidade                   |
+| fix      | Correção de bug                      |
+| docs     | Alterações na documentação           |
+| style    | Formatação, pontuação, espaçamento   |
+| refactor | Refatoração sem adicionar ou corrigir funcionalidades |
+| test     | Adição ou correção de testes         |
+| chore    | Atualizações de tarefas auxiliares   |
+
+**Exemplo de commit:**
+
+```
+feat(login): adicionar autenticação via OAuth
+
+Implementa login usando OAuth para melhorar a segurança.
+```
+
+> Para mais detalhes sobre fluxo de commits, push e Pull Requests, consulte o [Guia de Contribuição Avançado](Guia-de-Contribuicao-Avancado).
 
 ---
 
-## 📝 Como se tornar um(a) Apoiador(a)
+## 💻 Padrões de Código
 
-Crie uma *Issue* no repositório com as seguintes informações:
+Para manter a consistência e qualidade do código, siga as seguintes práticas:
 
-1. Nome da instituição ou comunidade
-2. Site oficial ou rede social principal
-3. Motivo do apoio
-4. Forma de colaboração pretendida (divulgação, adoção, participação, etc.)
-
-👉 **[Clique aqui para enviar sua proposta de apoio institucional](https://github.com/qway-tech/qa2ts-brasil/issues/new?template=apoio-institucional.yml&title=%F0%9F%8F%A2%20[Apoio]%20Nome%20da%20Institui%C3%A7%C3%A3o)**
+- Utilize **ESLint** com as regras configuradas no projeto.  
+- Formate o código com **Prettier** antes de cada commit.  
+- Use **camelCase** para nomes de variáveis e funções.  
+- Use **PascalCase** para nomes de classes.  
+- Comentários claros e objetivos, preferencialmente em português.  
+- Evite código duplicado e mantenha funções com responsabilidade única.  
 
 ---
 
-## 💛 Vamos fortalecer a qualidade de software no Brasil, juntos.
+## 💡 Boas Práticas
 
-Cada apoio institucional ajuda a construir um ecossistema **mais justo, técnico e acessível** para todos os profissionais de QA.
+- Faça commits pequenos e frequentes.  
+- Revise seu código antes de submeter Pull Requests.  
+- Utilize ferramentas de análise estática para detectar problemas antecipadamente.  
+- Comunique-se claramente nas descrições de PRs e issues.  
+- Participe das discussões para melhorar o projeto.  
+
+---
+
+## 📚 Links Úteis
+
+- [⚙️ Configuração do Ambiente — QA₂TS-Brasil](04-%E2%80%90-Configura%C3%A7%C3%A3o-do-Ambiente)  
+- [Guia de Contribuição Avançado](Guia-de-Contribuicao-Avancado)  
+
+---
+
+*Este documento é mantido pela equipe de desenvolvimento do projeto QA₂TS e está sujeito a atualizações.*
