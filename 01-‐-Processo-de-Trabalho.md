@@ -82,9 +82,17 @@ Uma Issue ou PR é considerada “concluída” quando:
 
 ## 🧪 Qualidade e Testes
 
-- **Unitário/Componente**: React Testing Library, mocks via **MSW**, `jest-axe` para checks de acessibilidade.  
-- **Integração leve**: Foco em comportamento do usuário e contratos HTTP mockados.  
-- **E2E (planejado)**: Playwright ou Cypress para fluxos críticos (login, quiz, prova).  
+- **Unitário e de Componentes**:  
+  - **Framework**: [Jest](https://jestjs.io/)  
+  - **Biblioteca de testes de UI**: [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)  
+  - **Extensões de assertions**: `@testing-library/jest-dom`  
+  - **Suporte a TypeScript**: `ts-jest`  
+  - **Mocks**: `jest.mock()` e recursos da Testing Library (uso de MSW planejado).  
+  - **Acessibilidade**: `jest-axe` para validações a11y.  
+
+- **Integração leve**: Foco em comportamento do usuário e contratos HTTP mockados.
+
+- **E2E (planejado)**: Playwright ou Cypress para fluxos críticos (login, quiz, prova).
 
 Padrões e exemplos ficam em [Padrões e Convenções](07-%E2%80%90-Padr%C3%B5es-e-Conven%C3%A7%C3%B5es) e [Solução Técnica](03-%E2%80%90-Solu%C3%A7%C3%A3o-T%C3%A9cnica).
 
