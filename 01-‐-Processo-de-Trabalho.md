@@ -1,21 +1,19 @@
-# 🛠️ Processo de Trabalho — QA₂TS-Brasil (Way of Working)
+# 🛠️ Processo de Trabalho — QA₂TS-Brasil
 
 Este documento define **como organizamos nosso trabalho** no **QA₂TS-Brasil**, garantindo que todos saibam **como contribuir**, **como as decisões são tomadas** e **quais boas práticas seguimos**.
 
-> 📌 **Onde o quê vive**
-> - **/docs no repositório**: documentação institucional (visão do projeto, trilhas, certificações, licença).
-> - **Wiki**: documentação de projeto (processo de trabalho, arquitetura, solução técnica, decisões, backlog, etc.).
-
-Links úteis: [[Início]], [[Solução Técnica]], [[Arquitetura]], [[Princípios de Engenharia]], [[Backlog e Roadmap]], [[Reuniões & Decisões]], [[Glossário & Convenções]].
+> 📌 **Onde encontrar cada tipo de informação**
+> - **`/docs` no repositório** — Documentação institucional (visão do projeto, trilhas, certificações, licença).  
+> - **Wiki** — Documentação técnica e operacional (processo de trabalho, arquitetura, solução técnica, decisões, backlog, etc.).
 
 ---
 
 ## 📌 Princípios
 
-- **Transparência** — Discussões e decisões públicas no GitHub.
-- **Colaboração** — Contribuições são bem-vindas em qualquer nível.
-- **Qualidade** — Padrões técnicos/pedagógicos elevados, revisados por pares.
-- **Documentação viva** — Mantida e atualizada por quem muda o sistema.
+- **Transparência** — Discussões e decisões públicas no GitHub.  
+- **Colaboração** — Contribuições são bem-vindas em qualquer nível.  
+- **Qualidade** — Padrões técnicos e pedagógicos elevados, revisados por pares.  
+- **Documentação viva** — Atualizada sempre que houver mudanças no sistema.
 
 ---
 
@@ -23,89 +21,94 @@ Links úteis: [[Início]], [[Solução Técnica]], [[Arquitetura]], [[Princípio
 
 | Área | Uso |
 |------|-----|
-| **Issues** | Tarefas, bugs, RFCs/ideias e discussões. |
-| **Pull Requests (PRs)** | Propostas de mudança (código, infra, docs). |
-| **Projects** | Backlog e roadmap por status/prioridade (ver [[Backlog e Roadmap]]). |
-| **Wiki** | Documentação técnica/operacional do projeto. |
-| **/docs** | Documentação institucional voltada a usuários/empresas. |
+| **Issues** | Registro de tarefas, bugs, RFCs/ideias e discussões. |
+| **Pull Requests (PRs)** | Propostas de alteração no código, infraestrutura ou documentação. |
+| **Projects** | Backlog e roadmap organizados por status e prioridade ([ver Roadmap e Backlog Público](08-%E2%80%90-Roadmap-e-Backlog-P%C3%BAblico)). |
+| **Wiki** | Documentação técnica e operacional do projeto. |
+| **`/docs`** | Documentação institucional voltada a usuários e empresas. |
 
 ---
 
 ## 🗂 Fluxo de Trabalho
 
-1. **Abrir uma Issue**
-   - Descreva problema/ideia/escopo claro.
-   - Use *labels* (`bug`, `feature`, `infra`, `docs`, `a11y`, `tests`, `good first issue`, etc.).
-   - Referencie páginas da Wiki quando aplicável (ex.: requisitos ou ADRs em [[Reuniões & Decisões]]).
+1. **Abrir uma Issue**  
+   - Descreva problema, ideia ou escopo de forma clara.  
+   - Use *labels* apropriadas (`bug`, `feature`, `infra`, `docs`, `a11y`, `tests`, `good first issue`, etc.).  
+   - Quando aplicável, referencie páginas da Wiki relacionadas (ex.: requisitos ou ADRs em [Reuniões & Decisões](Reunioes-e-Decisoes)).
 
-2. **Discussão & Priorização**
-   - A triagem move a issue para o **Projects** (coluna *Backlog*).
-   - Priorização por **impacto**, **complexidade** e **dependências**.
+2. **Discussão e Priorização**  
+   - A triagem move a issue para o **Projects** (coluna *Backlog*).  
+   - Priorização baseada em **impacto**, **complexidade** e **dependências**.
 
-3. **Implementação**
-   - Crie *branch* a partir da `main` com o padrão:
+3. **Implementação**  
+   - Crie uma *branch* a partir da `main` com o padrão:  
      ```
      tipo/slug-curto
      ```
-     Exemplos: `feature/quiz-automacao`, `fix/login-redirect`, `docs/woh-atualizado`.
-   - Commits em **Conventional Commits**:
+     Exemplos:  
+     `feature/quiz-automacao`  
+     `fix/login-redirect`  
+     `docs/processo-trabalho-atualizado`
+   - Use o padrão **Conventional Commits**:  
      - `feat: ...`, `fix: ...`, `docs: ...`, `test: ...`, `chore: ...`, `refactor: ...`.
 
-4. **Pull Request (PR)**
-   - Relacione a Issue (`Closes #123`).
-   - Inclua **escopo, como testar, riscos e screenshots** (quando visual).
+4. **Pull Request (PR)**  
+   - Relacione a Issue (`Closes #123`).  
+   - Inclua escopo, instruções de teste, riscos e *screenshots* (se aplicável).  
    - Testes, linter e typecheck devem passar no CI.
 
-5. **Revisão & Aprovação**
-   - Pelo menos **1 revisor** (2 se mudança crítica).
-   - Feedback direto no PR; aplique ajustes solicitados.
+5. **Revisão e Aprovação**  
+   - Pelo menos **1 revisor** (2 em mudanças críticas).  
+   - Feedback direto no PR; ajustes solicitados devem ser aplicados.
 
-6. **Merge & Deploy**
-   - Mantenedores executam o merge.
-   - Deploy/preview automatizado quando aplicável.
-   - Atualize a Wiki/Docs se houver impacto (ex.: [[Solução Técnica]]/[[Arquitetura]]).
-
----
-
-## ✅ Definição de Pronto (DoD)
-
-Uma issue/PR é considerada “pronta” quando:
-- 📦 Entrega validada localmente e no CI (typecheck, lint, testes).
-- 🧪 Testes relevantes incluídos/atualizados (unit/RTL, MSW, a11y com `jest-axe` quando aplicável).
-- 📘 Documentação impactada atualizada (Wiki e/ou `/docs`).
-- 🔗 PR vincula a Issue e descreve claramente “o que” e “como validar”.
+6. **Merge e Deploy**  
+   - Mantenedores executam o merge.  
+   - Deploy/preview automatizado quando aplicável.  
+   - Atualize a [Solução Técnica](03-%E2%80%90-Solu%C3%A7%C3%A3o-T%C3%A9cnica) e/ou [Arquitetura](02-%E2%80%90-Arquitetura) se houver impacto.
 
 ---
 
-## 🧪 Qualidade & Testes
+## ✅ Definição de Feito (DoD)
 
-- **Unit/Componente**: React Testing Library, mocks via **MSW**, `jest-axe` para checks de acessibilidade.
-- **Integração leve**: focar em comportamento do usuário e contratos HTTP mockados.
-- **E2E (futuro)**: Playwright/Cypress para fluxos críticos (login, quiz, prova).
+Uma Issue ou PR é considerada “concluída” quando:
+- 📦 Entrega validada localmente e no CI (typecheck, lint, testes).  
+- 🧪 Testes relevantes incluídos ou atualizados (unitários, integração, a11y com `jest-axe` quando aplicável).  
+- 📘 Documentação impactada atualizada (Wiki e/ou `/docs`).  
+- 🔗 PR vinculado à Issue com descrição clara de *o que* foi feito e *como validar*.
 
-Padrões e exemplos ficam em [[Princípios de Engenharia]] e [[Solução Técnica]].
+‼️Atenção: há diferença entre Pronto (Definition of Ready) e Feito (Definition of Done).
+
+---
+
+## 🧪 Qualidade e Testes
+
+- **Unitário/Componente**: React Testing Library, mocks via **MSW**, `jest-axe` para checks de acessibilidade.  
+- **Integração leve**: Foco em comportamento do usuário e contratos HTTP mockados.  
+- **E2E (planejado)**: Playwright ou Cypress para fluxos críticos (login, quiz, prova).  
+
+Padrões e exemplos ficam em [Padrões e Convenções](07-%E2%80%90-Padr%C3%B5es-e-Conven%C3%A7%C3%B5es) e [Solução Técnica](03-%E2%80%90-Solu%C3%A7%C3%A3o-T%C3%A9cnica).
 
 ---
 
 ## 🧭 Comunicação
 
-- **Assíncrona por padrão**: Issues e PRs concentram as discussões.
-- **Reuniões pontuais**: quando necessário; resultados viram *notas* em [[Reuniões & Decisões]].
-- **Decisões arquiteturais**: registrar como ADR resumido em [[Reuniões & Decisões]] e/ou nas páginas de [[Arquitetura]] / [[Solução Técnica]].
+- **Assíncrona por padrão** — Issues e PRs concentram discussões.  
+- **Reuniões pontuais** — Quando necessárias; resultados viram notas em [Reuniões & Decisões](Reunioes-e-Decisoes).  
+- **Decisões arquiteturais** — Registradas como ADR resumido em [Reuniões & Decisões](Reunioes-e-Decisoes) e/ou nas páginas de [Arquitetura](02-%E2%80%90-Arquitetura) / [Solução Técnica](03-%E2%80%90-Solu%C3%A7%C3%A3o-T%C3%A9cnica).
 
 ---
 
 ## 📅 Ciclos, Roadmap e Milestones
 
-- Preferimos **entregas pequenas e frequentes**.
-- Planejamento e progresso no **Projects** (ver [[Backlog e Roadmap]]).
-- Milestones agrupam temas/versões quando fizer sentido.
+- Preferimos **entregas pequenas e frequentes**.  
+- Planejamento e progresso no [Roadmap e Backlog Público](08-%E2%80%90-Roadmap-e-Backlog-P%C3%BAblico).  
+- Milestones agrupam temas ou versões quando fizer sentido.
 
 ---
 
-## 🔐 Licença & Conduta
+## 🔐 Licença e Conduta
 
-- Licença: **CC BY-SA 4.0** (ver `/docs/04-Licenca.md`).
+- Licença: **CC BY-SA 4.0** (ver `/docs/04-Licenca.md`).  
 - Respeito e colaboração são mandatórios; tratativas devem permanecer no GitHub.
 
 ---
