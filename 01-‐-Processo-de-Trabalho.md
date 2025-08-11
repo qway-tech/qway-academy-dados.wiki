@@ -1,4 +1,4 @@
-# 🛠️ Forma de Trabalho — QA₂TS-Brasil
+# 🛠️ Processo de Trabalho — QA₂TS-Brasil
 
 Este documento define **como organizamos nosso trabalho** no projeto **QA₂TS-Brasil**, garantindo que todos os colaboradores saibam **como contribuir**, **como as decisões são tomadas** e **quais são as boas práticas adotadas**.
 
