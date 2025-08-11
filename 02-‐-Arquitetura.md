@@ -19,29 +19,30 @@ O objetivo é oferecer uma visão clara para colaboradores técnicos e facilitar
 A arquitetura segue um modelo **modular e distribuído**, composta por:
 
 1. **Frontend**  
-   - Interface pública do portal de certificações.  
+   - Interface pública do portal de certificações e quizzes.  
    - Layout responsivo, compatível com dispositivos móveis.  
-   - Tecnologias previstas: HTML5, CSS3, JavaScript (React ou Vue.js).  
+   - **Stack atual**: React + TypeScript + Vite.  
+   - Testes unitários e de componentes com **Jest** e **React Testing Library**.
 
-2. **Backend**  
+2. **Backend** *(MVP planejado)*  
    - API para gerenciamento de usuários, quizzes, resultados e certificados.  
-   - Foco em segurança, desempenho e fácil manutenção.  
-   - Tecnologias previstas: Node.js (Express) ou Python (FastAPI/Django).  
+   - Implementação inicial em **Node.js (Express)**, com suporte a TypeScript.  
+   - Foco em segurança, desempenho e fácil manutenção.
 
-3. **Banco de Dados**  
-   - Armazena progresso, questões, gabaritos e histórico de certificações.  
-   - Opção inicial: PostgreSQL.  
-   - Backup automático e replicação para alta disponibilidade.  
+3. **Banco de Dados** *(planejado)*  
+   - Armazenamento de progresso, questões, gabaritos e histórico de certificações.  
+   - Opção inicial: **PostgreSQL**.  
+   - Backup automático e replicação para alta disponibilidade.
 
 4. **Integrações**  
-   - Login via **GitHub OAuth** (com PKCE para maior segurança).  
-   - Armazenamento de provas e revisões no próprio GitHub.  
-   - Serviços externos para geração e verificação de certificados digitais.  
+   - Login via **GitHub OAuth** com **PKCE**.  
+   - Armazenamento de questões e revisões em repositórios GitHub.  
+   - Serviços externos para geração e verificação de certificados digitais.
 
 5. **Infraestrutura**  
-   - Hospedagem em nuvem (ex.: Render, Railway, Vercel ou GitHub Pages).  
-   - Deploy automatizado via GitHub Actions.  
-   - Monitoramento e logs centralizados.  
+   - Hospedagem em nuvem: **Vercel** (frontend) e **Railway/Render** (backend).  
+   - Deploy automatizado via **GitHub Actions**.  
+   - Monitoramento e logs centralizados.
 
 ---
 
@@ -65,9 +66,9 @@ A arquitetura segue um modelo **modular e distribuído**, composta por:
 
 ## 📌 Próximos Passos Arquiteturais
 
-- Definir **MVP técnico** e tecnologias finais.  
+- Finalizar definição do **MVP técnico**.  
 - Criar diagramas de arquitetura de alto nível (C4 Model – Nível 1 e 2).  
-- Configurar ambiente inicial de desenvolvimento.  
+- Configurar o ambiente inicial de desenvolvimento ([ver Configuração do Ambiente](04-%E2%80%90-Configura%C3%A7%C3%A3o-do-Ambiente)).  
 - Documentar APIs e fluxos de autenticação ([ver Solução Técnica](03-%E2%80%90-Solu%C3%A7%C3%A3o-T%C3%A9cnica)).
 
 ---
