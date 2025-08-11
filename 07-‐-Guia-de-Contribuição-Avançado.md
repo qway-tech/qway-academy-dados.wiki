@@ -1,34 +1,28 @@
-# Guia de Contribuição Avançado
+# 🛠 Guia de Contribuição Avançado — QA₂TS-Brasil
 
 Bem-vindo ao Guia de Contribuição Avançado do projeto QA₂TS-Brasil. Este documento tem como objetivo auxiliar colaboradores que desejam aprofundar seus conhecimentos e contribuir de forma mais eficiente e estruturada para o projeto.
 
 ## Índice
 
-- [Configuração do Ambiente](#configuração-do-ambiente)
-- [Fluxo de Trabalho Git Avançado](#fluxo-de-trabalho-git-avançado)
-- [Padrões de Código e Estilo](#padrões-de-código-e-estilo)
-- [Testes Automatizados](#testes-automatizados)
-- [Documentação](#documentação)
-- [Boas Práticas](#boas-práticas)
-- [Observações Finais](#observações-finais)
+- [⚙️ Configuração do Ambiente](#-configuração-do-ambiente)
+- [🔄 Fluxo de Trabalho Git Avançado](#-fluxo-de-trabalho-git-avançado)
+- [🎨 Padrões de Código e Estilo](#-padrões-de-código-e-estilo)
+- [🧪 Testes Automatizados](#-testes-automatizados)
+- [📚 Documentação](#-documentação)
+- [💡 Boas Práticas](#-boas-práticas)
+- [🏁 Observações Finais](#-observações-finais)
 
 ---
 
-## Configuração do Ambiente
+## ⚙️ Configuração do Ambiente
 
 Os detalhes completos de configuração do ambiente estão documentados na página:
 
-➡️ [Configuração do Ambiente — QA₂TS-Brasil](04-%E2%80%90-Configura%C3%A7%C3%A3o-do-Ambiente)
-
-Antes de prosseguir com contribuições avançadas, leia essa página para garantir que:
-
-- Todas as dependências estejam instaladas corretamente
-- As variáveis de ambiente estejam configuradas conforme o projeto
-- As versões de ferramentas recomendadas sejam compatíveis
+[🔗 Configuração do Ambiente — QA₂TS-Brasil](04-%E2%80%90-Configura%C3%A7%C3%A3o-do-Ambiente)
 
 ---
 
-## Fluxo de Trabalho Git Avançado
+## 🔄 Fluxo de Trabalho Git Avançado
 
 Para manter a organização e qualidade do código, siga o fluxo de trabalho Git descrito:
 
@@ -41,7 +35,7 @@ Para manter a organização e qualidade do código, siga o fluxo de trabalho Git
 
 2. **Criar uma Branch de Funcionalidade**
 
-   ```plaintext
+   ```bash
    git checkout develop
    git pull origin develop
    git checkout -b feature/nome-da-funcionalidade
@@ -59,21 +53,21 @@ Para manter a organização e qualidade do código, siga o fluxo de trabalho Git
 
    Exemplos de tipos:
 
-   | Tipo     | Descrição                        |
-   |----------|---------------------------------|
-   | feat     | Nova funcionalidade              |
-   | fix      | Correção de bug                 |
-   | docs     | Alterações na documentação      |
+   | Tipo     | Descrição                              |
+   | -------- | ------------------------------------ |
+   | feat     | Nova funcionalidade                   |
+   | fix      | Correção de bug                      |
+   | docs     | Alterações na documentação           |
    | style    | Formatação, falta de ponto e vírgula, etc. |
-   | refactor | Refatoração sem adição nem correção |
-   | test     | Adição ou correção de testes    |
-   | chore    | Atualização de tarefas auxiliares |
+   | refactor | Refatoração sem adição nem correção  |
+   | test     | Adição ou correção de testes         |
+   | chore    | Atualização de tarefas auxiliares    |
 
 4. **Pull Request**
 
    - Faça o push da branch:
 
-     ```plaintext
+     ```bash
      git push origin feature/nome-da-funcionalidade
      ```
 
@@ -83,7 +77,7 @@ Para manter a organização e qualidade do código, siga o fluxo de trabalho Git
 
 ---
 
-## Padrões de Código e Estilo
+## 🎨 Padrões de Código e Estilo
 
 Para garantir a consistência do código, siga os padrões abaixo:
 
@@ -95,7 +89,7 @@ Para garantir a consistência do código, siga os padrões abaixo:
 
 ---
 
-## Testes Automatizados
+## 🧪 Testes Automatizados
 
 O projeto utiliza testes automatizados para garantir a qualidade do código.
 
@@ -103,7 +97,7 @@ O projeto utiliza testes automatizados para garantir a qualidade do código.
 - **Localização dos testes**: dentro da pasta `__tests__` ou arquivos com `.test.js`  
 - **Rodar os testes**:
 
-  ```plaintext
+  ```bash
   npm test
   ```
 
@@ -115,7 +109,7 @@ O projeto utiliza testes automatizados para garantir a qualidade do código.
 
 ---
 
-## Documentação
+## 📚 Documentação
 
 Manter a documentação atualizada é fundamental:
 
@@ -126,7 +120,7 @@ Manter a documentação atualizada é fundamental:
 
 ---
 
-## Boas Práticas
+## 💡 Boas Práticas
 
 - Faça commits pequenos e frequentes  
 - Revise seu código antes de submeter PR  
@@ -136,7 +130,7 @@ Manter a documentação atualizada é fundamental:
 
 ---
 
-## Observações Finais
+## 🏁 Observações Finais
 
 Contribuir para o QA₂TS é uma oportunidade para crescer profissionalmente e colaborar com uma comunidade ativa. Siga este guia para garantir que suas contribuições sejam integradas com qualidade e eficiência.
 
