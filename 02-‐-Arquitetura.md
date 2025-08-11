@@ -53,49 +53,52 @@ A arquitetura segue um modelo **modular e distribuído**, composta por:
 
 ```mermaid
 flowchart TB
-  subgraph User["👤 Usuário"]
-    UBrowser["Navegador"]
+  %% Perfis de usuário
+  subgraph Users["Usuários"]
+    P["Participante"]
+    R["Revisor(a)"]
   end
 
-  subgraph FE["Frontend (Vite · React · TS)"]
+  %% Frontend
+  subgraph FE["Frontend (React · TS · Vite)"]
     FEApp["SPA"]
   end
 
+  %% Autenticação
+  subgraph Auth["GitHub OAuth (PKCE)"]
+    GHAuth["/authorize"]
+  end
+
+  %% GitHub
   subgraph GH["GitHub"]
-    GHRepo["Repo (JSON e artefatos públicos)"]
+    GHRepo["Repositório (JSON, artefatos)"]
     GHAPI["GitHub REST API"]
+    Actions["GitHub Actions (Workflows)"]
   end
 
-  subgraph CI["GitHub Actions (CI/CD)"]
-    Build["Build & Test"]
-    Publish["Publicar artefatos"]
-  end
-
-  %% Opcional
+  %% Backend opcional
   subgraph BE["Backend / Edge Proxy (opcional)"]
-    BEApi["/api — cache · validação · rate limit · segredos"]
+    BEApi["/api (cache, validação, segredos)"]
   end
 
-  subgraph OAuth["GitHub OAuth (PKCE)"]
-    OAuthAuth["/authorize"]
-  end
-
-  %% Fluxos principais
-  UBrowser --> FEApp
-
-  %% Caminho A: Direto do FE -> GitHub (sem backend)
-  FEApp -.->|A: leitura pública| GHRepo
-  FEApp -.->|A: REST com ETag| GHAPI
-
-  %% Caminho B: Via Backend/Proxy
-  FEApp -->|B: fetch /api/\*| BEApi
-  BEApi -->|Leitura/Cache| GHAPI
-  BEApi -->|Leitura pública| GHRepo
+  %% Navegação
+  P --> FEApp
+  R --> FEApp
 
   %% Login
-  FEApp -->|OAuth PKCE| OAuthAuth
+  FEApp -->|Login| GHAuth
 
-  %% CI/CD
-  GHRepo --> Build
-  Build --> Publish
-  Publish --> GHRepo
+  %% Leitura direta (MVP)
+  FEApp -.->|Leitura pública| GHRepo
+  FEApp -.->|REST com ETag| GHAPI
+
+  %% Escrita via backend (PR/push)
+  FEApp -->|Enviar respostas| BEApi
+  BEApi -->|Criar PR| GHAPI
+  GHAPI -->|Atualiza| GHRepo
+  GHRepo -->|Dispara| Actions
+  Actions -->|Correção e artefatos| GHRepo
+  FEApp -.->|Consultar status/resultados| GHAPI
+
+  %% Revisão humana
+  R -.->|Revisar PR / comentar| GHRepo
