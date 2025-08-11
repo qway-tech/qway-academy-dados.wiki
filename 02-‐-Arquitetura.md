@@ -53,46 +53,33 @@ A arquitetura segue um modelo **modular e distribuído**, composta por:
 
 ```mermaid
 flowchart TB
-  %% C4-L1 (Contexto) – QA2TS-Brasil
-
-  subgraph Pessoas[Usuários]
-    U[Usuário/Participante]
-    R[Revisor(a)]
+  %% Pessoas
+  subgraph Pessoas ["Pessoas"]
+    U["Usuário/Participante"]
+    R["Revisor(a)"]
   end
 
-  subgraph Plataforma[Plataforma QA₂TS-Brasil]
-    FE[Frontend (React + TS + Vite)]
-    API[(Backend / Functions - MVP planejado)]
+  %% Plataforma
+  subgraph Plataforma ["Plataforma QA₂TS-Brasil"]
+    FE["Frontend (React + TS + Vite)"]
+    API["Backend / Functions — MVP planejado"]
   end
 
-  subgraph GitHub[GitHub]
-    GHRepo[(Repositório\nCódigo + Dados JSON)]
-    GHAuth[(OAuth GitHub / PKCE)]
-    GHAct[GitHub Actions\n(CI/CD + Validação)]
+  %% GitHub
+  subgraph GitHub ["GitHub"]
+    GHRepo["Repositório (Código + Dados JSON)"]
+    GHAuth["OAuth GitHub / PKCE"]
+    GHAct["GitHub Actions (CI/CD + Validação)"]
   end
 
-  %% Interações
   U -->|Acessa portal| FE
   R -->|Revisa/Interage| FE
 
   FE -->|Login OAuth 2.0 + PKCE| GHAuth
   FE -->|Consome APIs| API
 
-  %% Persistência atual
-  API -->|Lê/Escreve via PR| GHRepo
-  FE -. Leitura (conteúdo público) .-> GHRepo
+  API -->|Leitura/Escrita via PR| GHRepo
+  FE -.->|Leitura (público)| GHRepo
 
-  %% CI/CD
-  GHAct -->|Valida JSON Schema,\nroda testes e build| GHRepo
-  GHRepo -->|Publica artefatos / preview| FE
-
-  %% Estilos
-  classDef ext fill:#f6f8fa,stroke:#9aa1a7,color:#24292e;
-  classDef core fill:#e6fffb,stroke:#00b8a9,color:#0b3d3b;
-  classDef store fill:#fff3cd,stroke:#f0ad4e,color:#6b4900;
-  classDef infra fill:#e8eaf6,stroke:#3f51b5,color:#1a237e;
-
-  class U,R ext;
-  class FE,API core;
-  class GHRepo store;
-  class GHAuth,GHAct infra;
+  GHAct -->|Valida JSON Schema, testes e build| GHRepo
+  GHRepo -->|Artefatos/preview| FE
