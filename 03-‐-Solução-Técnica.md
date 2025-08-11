@@ -13,19 +13,19 @@ Este documento descreve as **tecnologias, frameworks, ferramentas e padrões** a
 
 ---
 
-## 📐 Stack Tecnológico
+## 📐 Stack Tecnológico Atual (MVP)
 
 | Camada / Área              | Tecnologia / Ferramenta | Observações |
 |----------------------------|-------------------------|-------------|
-| **Frontend**               | HTML5, CSS3, JavaScript (ES6+) | Base responsiva e acessível. |
-|                            | React ou Vue.js *(a definir)* | SPA para melhor escalabilidade e manutenibilidade. |
-| **Backend**                | Node.js (Express) ou Python (FastAPI/Django) | API REST para quizzes, resultados e certificados. |
-| **Banco de Dados**         | PostgreSQL              | Persistência relacional, com backup automatizado. |
+| **Frontend**               | React + TypeScript + Vite | SPA responsiva e acessível. |
+|                            | Jest + React Testing Library + MSW | Testes unitários, de componentes e mocks de API. |
+| **Backend** *(planejado)*  | Node.js (Express) + TypeScript | API REST para autenticação, quizzes e certificados. |
+| **Persistência** *(MVP)*   | Arquivos `.json` versionados no GitHub | Armazenamento de questões, gabaritos e resultados. |
 | **Autenticação**           | GitHub OAuth 2.0 + PKCE | Login seguro vinculado ao histórico do usuário. |
-| **Infraestrutura**         | Render / Railway / Vercel / GitHub Pages | Hospedagem e deploy contínuo. |
-| **CI/CD**                  | GitHub Actions          | Testes automatizados, build e deploy. |
-| **Versionamento**          | Git + GitHub            | Fluxo baseado em *Pull Requests*. |
-| **Monitoramento / Logs**   | Logtail, Grafana ou Prometheus | Acompanhamento de métricas e erros. |
+| **Infraestrutura**         | Vercel (frontend) + Railway/Render (backend) | Hospedagem e deploy contínuo. |
+| **CI/CD**                  | GitHub Actions | Testes automatizados, build e deploy. |
+| **Versionamento**          | Git + GitHub | Fluxo baseado em *Pull Requests*. |
+| **Monitoramento / Logs** *(planejado)* | Logtail, Grafana ou Prometheus | Acompanhamento de métricas e erros. |
 
 > Para entender como esses componentes se relacionam, consulte a página de [Arquitetura](02-%E2%80%90-Arquitetura).
 
@@ -45,10 +45,20 @@ Este documento descreve as **tecnologias, frameworks, ferramentas e padrões** a
 
 ## 📜 Padrões e Boas Práticas
 
-- **Padrão de código** definido via ESLint (JavaScript) ou Flake8/Black (Python).  
+- **Padrão de código** definido via ESLint + Prettier (JavaScript/TypeScript).  
 - **Commits semânticos** seguindo o padrão *Conventional Commits*.  
 - **Testes automatizados obrigatórios** para novas features e correções.  
 - **Documentação atualizada** junto a cada mudança no código.  
+
+---
+
+## 🧪 Estratégia de Testes
+
+- **Unitários / Componentes** → React Testing Library + Jest.  
+- **Mocks de API** → MSW (Mock Service Worker).  
+- **Integração leve** → Testes com mocks de dados e simulação de interações.  
+- **Acessibilidade** → `jest-axe` para checagem automatizada.  
+- **E2E (planejado)** → Playwright ou Cypress para fluxos críticos (login, quiz, emissão de certificado).
 
 ---
 
@@ -63,9 +73,9 @@ Este documento descreve as **tecnologias, frameworks, ferramentas e padrões** a
 
 ## 📌 Próximos Passos Técnicos
 
-- Decidir entre **React** e **Vue.js** para o frontend.  
-- Definir backend final: **Node.js** ou **Python**.  
-- Criar **MVP** com login via GitHub, módulo de quizzes e emissão de certificado.  
+- Implementar backend mínimo com **Node.js + Express**.  
+- Criar endpoints para login, quizzes e emissão de certificados.  
+- Definir formato final dos arquivos `.json` e estrutura de pastas.  
 - Configurar pipelines de CI/CD no **GitHub Actions**.  
 
 ---
