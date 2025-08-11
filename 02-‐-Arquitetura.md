@@ -29,10 +29,11 @@ A arquitetura segue um modelo **modular e distribuído**, composta por:
    - Implementação inicial em **Node.js (Express)**, com suporte a TypeScript.  
    - Foco em segurança, desempenho e fácil manutenção.
 
-3. **Banco de Dados** *(planejado)*  
-   - Armazenamento de progresso, questões, gabaritos e histórico de certificações.  
-   - Opção inicial: **PostgreSQL**.  
-   - Backup automático e replicação para alta disponibilidade.
+3. **Persistência de Dados** *(estado atual)*  
+   - Armazenamento em **arquivos JSON versionados no repositório GitHub**.  
+   - Estrutura validada por **JSON Schema** durante o CI.  
+   - Histórico e auditoria garantidos pelo versionamento Git.  
+   - Evolução futura: banco de dados relacional ou NoSQL conforme necessidade.
 
 4. **Integrações**  
    - Login via **GitHub OAuth** com **PKCE**.  
@@ -46,31 +47,52 @@ A arquitetura segue um modelo **modular e distribuído**, composta por:
 
 ---
 
-## 🔐 Segurança
+## 🧭 Diagrama de Contexto (C4 – Nível 1)
 
-- Autenticação segura com **OAuth 2.0** (GitHub).  
-- Controle de acesso por papéis: usuário, revisor, administrador.  
-- Criptografia de dados sensíveis.  
-- Versionamento e rastreabilidade total no GitHub.
+> Estado atual: Frontend em produção/andamento (React + TS + Vite), Backend **MVP planejado**, persistência provisória em **arquivos JSON versionados no GitHub**, autenticação via **GitHub OAuth (PKCE)** e validações no **GitHub Actions**.
 
----
+```mermaid
+flowchart TB
+  %% C4-L1 (Contexto) – QA2TS-Brasil
 
-## 🧩 Benefícios do Modelo
+  subgraph Pessoas[Usuários]
+    U[Usuário/Participante]
+    R[Revisor(a)]
+  end
 
-- **Colaboração facilitada** — Código aberto e revisões públicas.  
-- **Auditoria permanente** — Histórico completo de mudanças.  
-- **Interoperabilidade** — Integração simples com outros serviços.  
-- **Resiliência** — Backups automáticos e serviços redundantes.
+  subgraph Plataforma[Plataforma QA₂TS-Brasil]
+    FE[Frontend (React + TS + Vite)]
+    API[(Backend / Functions - MVP planejado)]
+  end
 
----
+  subgraph GitHub[GitHub]
+    GHRepo[(Repositório\nCódigo + Dados JSON)]
+    GHAuth[(OAuth GitHub / PKCE)]
+    GHAct[GitHub Actions\n(CI/CD + Validação)]
+  end
 
-## 📌 Próximos Passos Arquiteturais
+  %% Interações
+  U -->|Acessa portal| FE
+  R -->|Revisa/Interage| FE
 
-- Finalizar definição do **MVP técnico**.  
-- Criar diagramas de arquitetura de alto nível (C4 Model – Nível 1 e 2).  
-- Configurar o ambiente inicial de desenvolvimento ([ver Configuração do Ambiente](04-%E2%80%90-Configura%C3%A7%C3%A3o-do-Ambiente)).  
-- Documentar APIs e fluxos de autenticação ([ver Solução Técnica](03-%E2%80%90-Solu%C3%A7%C3%A3o-T%C3%A9cnica)).
+  FE -->|Login OAuth 2.0 + PKCE| GHAuth
+  FE -->|Consome APIs| API
 
----
+  %% Persistência atual
+  API -->|Lê/Escreve via PR| GHRepo
+  FE -. Leitura (conteúdo público) .-> GHRepo
 
-Feito com 💛 pela comunidade brasileira de QA.
+  %% CI/CD
+  GHAct -->|Valida JSON Schema,\nroda testes e build| GHRepo
+  GHRepo -->|Publica artefatos / preview| FE
+
+  %% Estilos
+  classDef ext fill:#f6f8fa,stroke:#9aa1a7,color:#24292e;
+  classDef core fill:#e6fffb,stroke:#00b8a9,color:#0b3d3b;
+  classDef store fill:#fff3cd,stroke:#f0ad4e,color:#6b4900;
+  classDef infra fill:#e8eaf6,stroke:#3f51b5,color:#1a237e;
+
+  class U,R ext;
+  class FE,API core;
+  class GHRepo store;
+  class GHAuth,GHAct infra;
