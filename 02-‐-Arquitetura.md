@@ -54,16 +54,16 @@ A arquitetura segue um modelo **modular e distribuído**, composta por:
 ```mermaid
 flowchart TB
   subgraph User["👤 Usuário"]
-    UBrowser["Navegador Web"]
+    UBrowser["Navegador"]
   end
 
-  subgraph FE["Frontend (Vite + React + TS)"]
-    FEApp["App SPA"]
+  subgraph FE["Frontend (Vite · React · TS)"]
+    FEApp["SPA"]
   end
 
   subgraph GH["GitHub"]
-    GHRepo["Repo: JSON/artefatos públicos (Pages/Raw)"]
-    GHAPI["GitHub REST API (ETag/Rate limit)"]
+    GHRepo["Repo (JSON e artefatos públicos)"]
+    GHAPI["GitHub REST API"]
   end
 
   subgraph CI["GitHub Actions (CI/CD)"]
@@ -72,8 +72,8 @@ flowchart TB
   end
 
   %% Opcional
-  subgraph BE["Backend / Edge Proxy (Opcional)"]
-    BEApi["/api — Cache, ETag, schema validation,\nrate limit, segredos"]
+  subgraph BE["Backend / Edge Proxy (opcional)"]
+    BEApi["/api — cache · validação · rate limit · segredos"]
   end
 
   subgraph OAuth["GitHub OAuth (PKCE)"]
@@ -84,11 +84,11 @@ flowchart TB
   UBrowser --> FEApp
 
   %% Caminho A: Direto do FE -> GitHub (sem backend)
-  FEApp -.->|A) Leitura pública (JSON/RAW)| GHRepo
-  FEApp -.->|A) REST com ETag| GHAPI
+  FEApp -.->|A: leitura pública| GHRepo
+  FEApp -.->|A: REST com ETag| GHAPI
 
   %% Caminho B: Via Backend/Proxy
-  FEApp -->|B) fetch /api/\*| BEApi
+  FEApp -->|B: fetch /api/\*| BEApi
   BEApi -->|Leitura/Cache| GHAPI
   BEApi -->|Leitura pública| GHRepo
 
