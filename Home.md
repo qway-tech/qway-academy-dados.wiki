@@ -1,7 +1,7 @@
 # 🏠 Página Inicial da Wiki — QA₂TS-Brasil
 
 Bem-vindo(a) à **Wiki** do projeto **QA₂TS-Brasil**.  
-Aqui você encontrará **a documentação técnica e operacional** que orienta o desenvolvimento, manutenção e evolução desta iniciativa open-source de **Qualidade de Software e Testes**.  
+Aqui você encontrará **a documentação técnica e operacional** que orienta o desenvolvimento, manutenção e evolução desta iniciativa open-source de **Qualidade de Software e Testes**.
 
 📌 **Importante:**  
 Informações institucionais sobre missão, governança, apoio e documentação das trilhas e certificações estão disponíveis no diretório [`docs/`](../tree/main/docs) do repositório.
@@ -23,12 +23,15 @@ A Wiki serve para registrar e manter **documentação viva**, útil para todos o
 
 ## 📑 Índice da Wiki
 
-- **[Processo de Trabalho (Way of Working)](01-‐-Processo-de-Trabalho)** — Como organizamos tarefas, comunicações e decisões.  
-- **[Arquitetura](Arquitetura)** — Visão de alto nível da arquitetura da plataforma.  
-- **[Solução Técnica](Solucao-Tecnica)** — Tecnologias, frameworks, bibliotecas e integrações utilizadas.  
-- **[Guia de Configuração do Ambiente](Configuracao-do-Ambiente)** — Passos para rodar o projeto localmente.  
-- **[Padrões de Código e Revisão](Padroes-de-Codigo-e-Revisao)** — Convenções, estilo e processo de PRs.  
-- **[Backlog e Roadmap](https://github.com/qway-tech/qa2ts-brasil/projects)** — Planejamento e progresso das funcionalidades.  
+- **[Processo de Trabalho](01-%E2%80%90-Processo-de-Trabalho)** — Como organizamos tarefas, comunicações e decisões.  
+- **[Arquitetura](02-%E2%80%90-Arquitetura)** — Visão de alto nível da arquitetura da plataforma.  
+- **[Solução Técnica](03-%E2%80%90-Solu%C3%A7%C3%A3o-T%C3%A9cnica)** — Tecnologias, frameworks, bibliotecas e integrações utilizadas.  
+- **[Estrutura do Repositório](04-%E2%80%90-Estrutura-do-Reposit%C3%B3rio)** — Organização de pastas e arquivos.  
+- **[Testes e Qualidade](05-%E2%80%90-Testes-e-Qualidade)** — Estratégia de testes, ferramentas e métricas.  
+- **[Guia de Contribuição Avançado](06-%E2%80%90-Guia-de-Contribui%C3%A7%C3%A3o-Avan%C3%A7ado)** — Fluxo completo para contribuição com código.  
+- **[Padrões e Convenções](07-%E2%80%90-Padr%C3%B5es-e-Conven%C3%A7%C3%B5es)** — Estilo de código, commits e documentação.  
+- **[Roadmap e Backlog Público](08-%E2%80%90-Roadmap-e-Backlog-P%C3%BAblico)** — Planejamento e progresso das funcionalidades.  
+- **[Referências e Recursos](09-%E2%80%90-Refer%C3%AAncias-e-Recurso)** — Links úteis, normas e materiais de apoio.  
 
 ---
 
@@ -36,7 +39,7 @@ A Wiki serve para registrar e manter **documentação viva**, útil para todos o
 
 Se você deseja colaborar, siga estes passos:
 
-1. Leia a página [Forma de Trabalho](Forma-de-Trabalho).  
+1. Leia a página [Processo de Trabalho](01-%E2%80%90-Processo-de-Trabalho).  
 2. Confira as tarefas abertas no [Backlog e Roadmap](https://github.com/qway-tech/qa2ts-brasil/projects).  
 3. Participe das discussões em *Issues* e *Pull Requests*.  
 
