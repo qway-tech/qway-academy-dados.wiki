@@ -1,4 +1,4 @@
-# 🧪 Testes e Qualidade — QA₂TS-Brasil
+# 🧪 Testes e Qualidade
 
 Este documento apresenta como o projeto **QA₂TS-Brasil** garante a qualidade de seu código e produto final, descrevendo práticas, ferramentas e organização dos testes implementados no repositório.
 
