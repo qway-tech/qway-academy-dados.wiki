@@ -1,4 +1,4 @@
-# 🏗️ Arquitetura — QA₂TS-Brasil
+# 🏗️ Arquitetura
 
 Este documento apresenta a **visão de alto nível da arquitetura** da plataforma **QA₂TS-Brasil**, destacando seus principais componentes, integrações e tecnologias de suporte.  
 O objetivo é oferecer uma visão clara para colaboradores técnicos e facilitar futuras decisões arquiteturais.
