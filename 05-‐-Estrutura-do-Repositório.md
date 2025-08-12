@@ -1,4 +1,4 @@
-# 🧭 Estrutura das Trilhas e Arquitetura Técnica — QA₂TS-Brasil
+# 🧭 Estrutura das Trilhas e Arquitetura Técnica
 
 Este documento apresenta:
 
