@@ -1,4 +1,4 @@
-# ⚙️ Configuração do Ambiente — QA₂TS-Brasil
+# ⚙️ Configuração do Ambiente
 
 Este guia explica como **configurar o ambiente local** para contribuir com o **QA₂TS-Brasil**.  
 Ao final, você será capaz de executar a aplicação em modo desenvolvimento, rodar testes e preparar builds para produção.
