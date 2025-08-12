@@ -1,4 +1,4 @@
-# 📚 10 – Referências e Recursos — QA₂TS-Brasil
+# 📚 10 – Referências e Recursos
 
 Esta página reúne as principais **referências técnicas, normativas e recursos externos** utilizados como base para o desenvolvimento e manutenção do **QA₂TS-Brasil**.
 
