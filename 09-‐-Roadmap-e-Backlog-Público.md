@@ -1,4 +1,4 @@
-# 🗺 Roadmap e Backlog Público — QA₂TS-Brasil
+# 🗺 Roadmap e Backlog Público
 
 Este documento apresenta o **planejamento estratégico** e o **backlog público** do projeto **QA₂TS-Brasil**, permitindo que qualquer pessoa acompanhe o andamento das iniciativas e contribua com sugestões ou implementações.
 
