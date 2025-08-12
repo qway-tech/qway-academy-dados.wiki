@@ -55,13 +55,6 @@ O backlog contém todas as ideias, melhorias e correções que **ainda não têm
 Você pode contribuir para o roadmap e backlog de várias formas:
 
 1. **Abrindo uma issue** no [repositório oficial](https://github.com/qway-tech/qa2ts-brasil/issues)  
-2. **Comentando nas discussões** já abertas no GitHub  
+2. **Comentando nas Discussões no GitHub](https://github.com/qway-tech/qa2ts-brasil/discussions)**  
 3. **Sugerindo melhorias** na [página de Processo de Trabalho](./08-‐-Processo-de-Trabalho)  
 4. **Enviando Pull Requests** seguindo o [Guia de Contribuição Avançado](./07-‐-Guia-de-Contribuição-Avancado)
-
----
-
-## 🔗 Links Úteis
-- [⚙️ Processo de Trabalho](./01-‐-Processo-de-Trabalho)
-- [🛠 Guia de Contribuição Avançado](./07-‐-Guia-de-Contribuição-Avançado)
-- [💬 Discussões no GitHub](https://github.com/qway-tech/qa2ts-brasil/discussions)
