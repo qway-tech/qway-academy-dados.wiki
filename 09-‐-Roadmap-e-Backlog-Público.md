@@ -63,5 +63,5 @@ Você pode contribuir para o roadmap e backlog de várias formas:
 
 ## 🔗 Links Úteis
 - [⚙️ Processo de Trabalho](./08-‐-Processo-de-Trabalho)
-- [🛠 Guia de Contribuição Avançado](./07-‐-Guia-de-Contribuição-Avancado)
+- [🛠 Guia de Contribuição Avançado](./07-‐-Guia-de-Contribuição-Avançado)
 - [💬 Discussões no GitHub](https://github.com/qway-tech/qa2ts-brasil/discussions)
