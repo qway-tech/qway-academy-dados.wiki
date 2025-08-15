@@ -9,7 +9,7 @@ Este documento apresenta:
 
 ## 1️⃣ Estrutura das Trilhas de Formação
 
-A formação do projeto **QA₂TS-Brasil** é organizada em três grandes frentes:
+A formação do projeto **QATS** é organizada em três grandes frentes:
 
 | Tipo                        | Foco Principal                            | Equivalente ISTQB                              |
 |-----------------------------|--------------------------------------------|-----------------------------------------------|
