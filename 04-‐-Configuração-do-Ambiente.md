@@ -1,6 +1,6 @@
 # ⚙️ Configuração do Ambiente
 
-Este guia explica como **configurar o ambiente local** para contribuir com o **QA₂TS-Brasil**.  
+Este guia explica como **configurar o ambiente local** para contribuir com o **QATS**.  
 Ao final, você será capaz de executar a aplicação em modo desenvolvimento, rodar testes e preparar builds para produção.
 
 ---
@@ -25,15 +25,15 @@ Antes de começar, instale as seguintes ferramentas:
 No terminal, execute:
 
 ```bash
-git clone https://github.com/qway-tech/qa2ts-brasil.git
-cd qa2ts-brasil
+git clone https://github.com/qway-tech/qats.git
+cd qats
 ```
 
 Se for contribuir, faça o **fork** antes e clone seu fork:
 
 ```bash
-git clone https://github.com/<seu-usuario>/qa2ts-brasil.git
-cd qa2ts-brasil
+git clone https://github.com/<seu-usuario>/qats.git
+cd qats
 ```
 
 ---
