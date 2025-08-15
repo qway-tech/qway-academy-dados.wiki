@@ -1,6 +1,6 @@
 # 📚 10 – Referências e Recursos
 
-Esta página reúne as principais **referências técnicas, normativas e recursos externos** utilizados como base para o desenvolvimento e manutenção do **QA₂TS-Brasil**.
+Esta página reúne as principais **referências técnicas, normativas e recursos externos** utilizados como base para o desenvolvimento e manutenção do **QATS**.
 
 ---
 
@@ -27,7 +27,7 @@ Esta página reúne as principais **referências técnicas, normativas e recurso
 ## 🎓 Conteúdos Educacionais e Comunidade
 
 - **Repositórios de aprendizado** relacionados a QA e testes no GitHub  
-- **Cursos e palestras** recomendados pela comunidade QA₂TS  
+- **Cursos e palestras** recomendados pela comunidade QATS  
 - **Discussões** e **RFCs** abertas (ver: [Processo de Trabalho](03-%E2%80%90-Processo-de-Trabalho))  
 - Fóruns e grupos especializados em qualidade de software  
 
