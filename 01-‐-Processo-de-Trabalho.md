@@ -1,6 +1,6 @@
 # 🛠️ Processo de Trabalho
 
-Este documento define **como organizamos nosso trabalho** no **QATS-Brasil**, garantindo que todos saibam **como contribuir**, **como as decisões são tomadas** e **quais boas práticas seguimos**.
+Este documento define **como organizamos nosso trabalho** no **QATS**, garantindo que todos saibam **como contribuir**, **como as decisões são tomadas** e **quais boas práticas seguimos**.
 
 > 📌 **Onde encontrar cada tipo de informação**
 > - **`/docs` no repositório** — Documentação institucional (visão do projeto, trilhas, certificações, licença).  
