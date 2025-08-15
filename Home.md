@@ -1,6 +1,6 @@
-# 🏠 Página Inicial da Wiki — QATS-Brasil
+# 🏠 Página Inicial da Wiki — QATS
 
-Bem-vindo(a) à **Wiki** do projeto **QATS-Brasil**.  
+Bem-vindo(a) à **Wiki** do projeto **QATS**.  
 Aqui você encontrará **a documentação técnica e operacional** que orienta o desenvolvimento, manutenção e evolução desta iniciativa open-source de **Qualidade de Software e Testes**.
 
 📌 **Importante:**  
@@ -41,7 +41,7 @@ A Wiki serve para registrar e manter **documentação viva**, útil para todos o
 Se você deseja colaborar, siga estes passos:
 
 1. Leia a página [Processo de Trabalho](01-%E2%80%90-Processo-de-Trabalho).  
-2. Confira as tarefas abertas no [Backlog e Roadmap](https://github.com/qway-tech/qats-brasil/projects).  
+2. Confira as tarefas abertas no [Backlog e Roadmap](https://github.com/qway-tech/qats/projects).  
 3. Participe das discussões em *Issues* e *Pull Requests*.  
 
 ---
