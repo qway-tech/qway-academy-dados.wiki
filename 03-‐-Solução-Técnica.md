@@ -1,6 +1,6 @@
 # 🛠️ Solução Técnica
 
-Este documento descreve as **tecnologias, frameworks, ferramentas e padrões** adotados para implementar a plataforma **QA₂TS-Brasil**, garantindo consistência, escalabilidade e facilidade de contribuição.
+Este documento descreve as **tecnologias, frameworks, ferramentas e padrões** adotados para implementar a plataforma **QATS**, garantindo consistência, escalabilidade e facilidade de contribuição.
 
 ---
 
