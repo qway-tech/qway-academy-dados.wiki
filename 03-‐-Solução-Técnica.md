@@ -80,4 +80,4 @@ Este documento descreve as **tecnologias, frameworks, ferramentas e padrões** a
 
 ---
 
-Feito com 💛 pela comunidade brasileira de QA.
+Feito com 💛 pela comunidade QWay.
