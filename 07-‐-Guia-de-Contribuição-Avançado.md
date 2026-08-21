@@ -34,7 +34,7 @@ Para manter a organização e qualidade do código, siga o fluxo de trabalho Git
 
 3. **Commit e Push**
 
-   - Faça commits claros e objetivos, seguindo os padrões de nomenclatura e estilo descritos na página [📏 Padrões e Convenções — QATS](08-%E2%80%90-Padr%C3%B5es-e-Conven%C3%A7%C3%B5es).  
+   - Faça commits claros e objetivos, seguindo os padrões de nomenclatura e estilo descritos na página [📏 Padrões e Convenções — QWay Academy](08-%E2%80%90-Padr%C3%B5es-e-Conven%C3%A7%C3%B5es).  
    - Após realizar os commits, envie sua branch para o repositório remoto com:
 
      ```bash
@@ -51,14 +51,14 @@ Para manter a organização e qualidade do código, siga o fluxo de trabalho Git
 
 ## 🎨 Referência a Padrões de Código e Estilo
 
-Os padrões de código, formatação, nomenclatura e organização de arquivos estão detalhados na página [📏 Padrões e Convenções — QATS](08-%E2%80%90-Padr%C3%B5es-e-Conven%C3%A7%C3%B5es).  
+Os padrões de código, formatação, nomenclatura e organização de arquivos estão detalhados na página [📏 Padrões e Convenções — QWay Academy](08-%E2%80%90-Padr%C3%B5es-e-Conven%C3%A7%C3%B5es).  
 Consulte-a para garantir que suas contribuições estejam alinhadas com as diretrizes do projeto.
 
 ---
 
 ## 🧪 Referência a Testes Automatizados
 
-Para informações completas sobre a estratégia de testes, ferramentas utilizadas, critérios de qualidade e exemplos, consulte a página [🧪 Testes e Qualidade — QATS](05-%E2%80%90-Testes-e-Qualidade).  
+Para informações completas sobre a estratégia de testes, ferramentas utilizadas, critérios de qualidade e exemplos, consulte a página [🧪 Testes e Qualidade — QWay Academy](05-%E2%80%90-Testes-e-Qualidade).  
 Alinhe seus testes aos padrões estabelecidos para garantir a qualidade do projeto.
 
 ---
@@ -66,7 +66,7 @@ Alinhe seus testes aos padrões estabelecidos para garantir a qualidade do proje
 ## 📚 Referência a Documentação
 
 Manter a documentação atualizada é fundamental para contribuições avançadas.  
-Para diretrizes completas sobre documentação, consulte a página [📚 Documentação — QATS](06-%E2%80%90-Documenta%C3%A7%C3%A3o).
+Para diretrizes completas sobre documentação, consulte a página [📚 Documentação — QWay Academy](06-%E2%80%90-Documenta%C3%A7%C3%A3o).
 
 ---
 
