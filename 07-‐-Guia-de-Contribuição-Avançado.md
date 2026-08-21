@@ -92,6 +92,4 @@ Este guia avançado complementa as demais páginas de contribuição, servindo c
 
 Dúvidas? Abra uma **Issue** e marque com `question`.
 
----
-
 **Feito com 💛 pela comunidade QWay.**
