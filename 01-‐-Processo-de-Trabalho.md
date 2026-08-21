@@ -121,5 +121,5 @@ Padrões ficam em **[Padrões e Convenções](07-%E2%80%90-Padr%C3%B5es-e-Conven
 
 ---
 
-Feito com 💛 pela comunidade brasileira de QA.  
+Feito com 💛 pela comunidade QWay.  
 Dúvidas? Abra uma **Issue** e marque com `question`.
