@@ -155,3 +155,9 @@ A seguir, a estrutura técnica do projeto (**excluindo** `node_modules`, `dist`,
 │           └── c99
 └── usuarios
     └── @exemplo
+
+---
+
+Dúvidas? Abra uma **Issue** e marque com `question`.
+
+**Feito com 💛 pela comunidade QWay.**
