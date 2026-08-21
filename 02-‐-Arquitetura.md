@@ -102,3 +102,7 @@ flowchart TB
 
   %% Revisão humana
   R -.->|Revisar PR / comentar| GHRepo
+
+---
+
+Feito com 💛 pela comunidade QWay.
