@@ -1,6 +1,6 @@
 # 🏗️ Arquitetura
 
-Este documento apresenta a **visão de alto nível da arquitetura** da plataforma **QATS**, destacando seus principais componentes, integrações e tecnologias de suporte.  
+Este documento apresenta a **visão de alto nível da arquitetura** da plataforma **QWay Academy**, destacando seus principais componentes, integrações e tecnologias de suporte.  
 O objetivo é oferecer uma visão clara para colaboradores técnicos e facilitar futuras decisões arquiteturais.
 
 ---
