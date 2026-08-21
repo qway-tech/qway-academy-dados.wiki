@@ -46,4 +46,4 @@ Se você deseja colaborar, siga estes passos:
 
 ---
 
-Feito com 💛 pela comunidade QWay.
+**Feito com 💛 pela comunidade QWay.**
