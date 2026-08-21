@@ -25,15 +25,15 @@ Antes de começar, instale as seguintes ferramentas:
 No terminal, execute:
 
 ```bash
-git clone https://github.com/qway-tech/qats.git
-cd qats
+git clone https://github.com/qway-tech/qway-academy-apps.git
+cd qway-academy-apps
 ```
 
 Se for contribuir, faça o **fork** antes e clone seu fork:
 
 ```bash
-git clone https://github.com/<seu-usuario>/qats.git
-cd qats
+git clone https://github.com/<seu-usuario>/qway-academy-apps.git
+cd qway-academy-apps
 ```
 
 ---
