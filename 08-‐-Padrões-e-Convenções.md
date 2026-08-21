@@ -1,6 +1,6 @@
 # 📏 Padrões e Convenções
 
-Esta página define os padrões de código, nomenclatura, formatação e organização que devem ser seguidos por todos os colaboradores do projeto QATS, garantindo consistência, qualidade e facilidade de manutenção.
+Esta página define os padrões de código, nomenclatura, formatação e organização que devem ser seguidos por todos os colaboradores do projeto QWay Academy, garantindo consistência, qualidade e facilidade de manutenção.
 
 ---
 
@@ -34,21 +34,21 @@ Esta página define os padrões de código, nomenclatura, formatação e organiz
 ## 🧪 Integração com Testes
 
 - Os testes devem seguir as convenções de localização e nomeação para facilitar a manutenção e execução automática.  
-- Para detalhes completos sobre estratégia, ferramentas e padrões de testes, consulte a página [🧪 Testes e Qualidade — QATS](05-%E2%80%90-Testes-e-Qualidade).
+- Para detalhes completos sobre estratégia, ferramentas e padrões de testes, consulte a página [🧪 Testes e Qualidade — QWay Academy](05-%E2%80%90-Testes-e-Qualidade).
 
 ---
 
 ## 🔄 Fluxo de Trabalho Git
 
-- O modelo de branching, processo de criação de branches, commits e Pull Requests está detalhado na página [🛠 Guia de Contribuição Avançado — QATS](08-%E2%80%90-Guia-de-Contribui%C3%A7%C3%A3o-Avan%C3%A7ado).
+- O modelo de branching, processo de criação de branches, commits e Pull Requests está detalhado na página [🛠 Guia de Contribuição Avançado — QWay Academy](08-%E2%80%90-Guia-de-Contribui%C3%A7%C3%A3o-Avan%C3%A7ado).
 
 ---
 
 ## 📚 Links Úteis
 
-- [🛠 Guia de Contribuição Avançado — QATS](08-%E2%80%90-Guia-de-Contribui%C3%A7%C3%A3o-Avan%C3%A7ado)  
-- [🧪 Testes e Qualidade — QATS](05-%E2%80%90-Testes-e-Qualidade)  
-- [📚 Documentação — QATS](06-%E2%80%90-Documenta%C3%A7%C3%A3o)
+- [🛠 Guia de Contribuição Avançado — QWay Academy](08-%E2%80%90-Guia-de-Contribui%C3%A7%C3%A3o-Avan%C3%A7ado)  
+- [🧪 Testes e Qualidade — QWay Academy](05-%E2%80%90-Testes-e-Qualidade)  
+- [📚 Documentação — QWay Academy](06-%E2%80%90-Documenta%C3%A7%C3%A3o)
 
 ---
 
