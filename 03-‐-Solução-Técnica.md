@@ -80,4 +80,6 @@ Este documento descreve as **tecnologias, frameworks, ferramentas e padrões** a
 
 ---
 
+Dúvidas? Abra uma **Issue** e marque com `question`.
+
 **Feito com 💛 pela comunidade QWay.**
