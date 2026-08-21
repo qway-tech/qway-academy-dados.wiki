@@ -58,3 +58,9 @@ Você pode contribuir para o roadmap e backlog de várias formas:
 2. **Comentando nas Discussões no GitHub](https://github.com/qway-tech/qats/discussions)**  
 3. **Sugerindo melhorias** na [página de Processo de Trabalho](./08-‐-Processo-de-Trabalho)  
 4. **Enviando Pull Requests** seguindo o [Guia de Contribuição Avançado](./07-‐-Guia-de-Contribuição-Avancado)
+
+---
+
+Dúvidas? Abra uma **Issue** e marque com `question`.
+
+**Feito com 💛 pela comunidade QWay.**
