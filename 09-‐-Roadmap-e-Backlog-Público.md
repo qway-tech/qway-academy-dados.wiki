@@ -1,6 +1,6 @@
 # 🗺 Roadmap e Backlog Público
 
-Este documento apresenta o **planejamento estratégico** e o **backlog público** do projeto **QATS**, permitindo que qualquer pessoa acompanhe o andamento das iniciativas e contribua com sugestões ou implementações.
+Este documento apresenta o **planejamento estratégico** e o **backlog público** do projeto **QWay Academy**, permitindo que qualquer pessoa acompanhe o andamento das iniciativas e contribua com sugestões ou implementações.
 
 Nosso objetivo é garantir **transparência**, **organização** e **colaboração aberta** no desenvolvimento da plataforma e de suas funcionalidades.
 
@@ -54,8 +54,8 @@ O backlog contém todas as ideias, melhorias e correções que **ainda não têm
 
 Você pode contribuir para o roadmap e backlog de várias formas:
 
-1. **Abrindo uma issue** no [repositório oficial](https://github.com/qway-tech/qats/issues)  
-2. **Comentando nas Discussões no GitHub](https://github.com/qway-tech/qats/discussions)**  
+1. **Abrindo uma issue** no [repositório oficial](https://github.com/qway-tech/qway-academy-apps/issues)  
+2. **Comentando nas Discussões no GitHub](https://github.com/qway-tech/qway-academy-apps/discussions)**  
 3. **Sugerindo melhorias** na [página de Processo de Trabalho](./08-‐-Processo-de-Trabalho)  
 4. **Enviando Pull Requests** seguindo o [Guia de Contribuição Avançado](./07-‐-Guia-de-Contribuição-Avancado)
 
