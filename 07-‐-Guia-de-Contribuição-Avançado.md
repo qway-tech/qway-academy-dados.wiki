@@ -86,4 +86,10 @@ Este guia avançado complementa as demais páginas de contribuição, servindo c
 
 ---
 
-*Este documento é mantido pela equipe de desenvolvimento do projeto QATS e está sujeito a atualizações.*
+*Este documento é mantido pela equipe de desenvolvimento do projeto QWay Academy e está sujeito a atualizações.*
+
+---
+
+Dúvidas? Abra uma **Issue** e marque com `question`.
+
+**Feito com 💛 pela comunidade QWay.**
