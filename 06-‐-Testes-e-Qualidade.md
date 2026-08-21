@@ -1,6 +1,6 @@
 # 🧪 Testes e Qualidade
 
-Este documento apresenta como o projeto **QATS** garante a qualidade de seu código e produto final, descrevendo práticas, ferramentas e organização dos testes implementados no repositório.
+Este documento apresenta como o projeto **QWay Academy** garante a qualidade de seu código e produto final, descrevendo práticas, ferramentas e organização dos testes implementados no repositório.
 
 O objetivo é manter um padrão elevado de qualidade técnica, garantir confiabilidade nas entregas e facilitar a colaboração entre contribuintes.
 
