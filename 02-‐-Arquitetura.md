@@ -105,4 +105,4 @@ flowchart TB
 
 ---
 
-Feito com 💛 pela comunidade QWay.
+**Feito com 💛 pela comunidade QWay.**
