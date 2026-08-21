@@ -43,3 +43,9 @@ Esta página reúne as principais **referências técnicas, normativas e recurso
 ---
 
 > **Nota:** Esta página será atualizada continuamente. Contribuições são bem-vindas via PR na Wiki.
+
+---
+
+Dúvidas? Abra uma **Issue** e marque com `question`.
+
+**Feito com 💛 pela comunidade QWay.**
