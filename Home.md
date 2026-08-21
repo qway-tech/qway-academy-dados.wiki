@@ -46,4 +46,6 @@ Se você deseja colaborar, siga estes passos:
 
 ---
 
+Dúvidas? Abra uma **Issue** e marque com `question`.
+
 **Feito com 💛 pela comunidade QWay.**
